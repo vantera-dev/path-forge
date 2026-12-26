@@ -4,7 +4,8 @@
 
 <p align="center">
   <b>O próximo ponto da sua build, em cima do jogo.</b><br>
-  Cole o link do guia e o Path Forge mostra o que colocar agora, um ponto de cada vez.
+  Cole o link do guia e o Path Forge mostra o que colocar agora, um ponto de cada vez.<br>
+  <b>Em português (BR) e inglês.</b>
 </p>
 
 <p align="center">
@@ -25,6 +26,11 @@
 - **Coloca tudo em ordem.** Pontos, ascendência, gemas e itens aparecem por etapa, da campanha ao endgame.
 - **Acompanha o jogo.** Quando você coloca um ponto no jogo, ele passa sozinho para o próximo.
 - **Avisa o que tirar.** Ao trocar de etapa, mostra primeiro os pontos que saem e depois os que entram.
+- **Sabe em que ponto você está.** Diga o seu nível, ou cole o link do seu personagem no poe.ninja, e a lista mostra só o que falta mudar.
+- **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde e ascendência é azul.
+- **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
+- **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
+- **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
 
 ### Em cima do jogo
@@ -33,7 +39,27 @@
   <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o próximo ponto e a fila" width="348">
 </p>
 
-Um quadro pequeno mostra o ponto de agora, onde ele fica na árvore e os próximos da fila.
+Um ícone pequeno fica sobre o jogo. Clique nele para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
+
+### Atlas
+
+<p align="center">
+  <img src="imagens/atlas.png" alt="Aba Atlas, com a árvore do jogo e o caminho numerado" width="900">
+</p>
+
+Escolha a prioridade (monstros raros, moedas, Tablets, Essências, baús, chefes e outras) e siga o caminho numerado na árvore. O que você pega no jogo se marca sozinho.
+
+### Em português e inglês
+
+<p align="center">
+  <img src="imagens/ponto-en.png" alt="A mesma janela do Path Forge, com o programa em inglês" width="900">
+</p>
+
+Nos Ajustes há duas opções: o idioma do programa e o idioma do seu jogo. Os nomes e efeitos dos pontos, das gemas e das classes ficam na língua em que você joga.
+
+### Builds
+
+Escolha a classe, a ascendência e o nível. A página de builds do Mobalytics ou do Maxroll abre dentro do programa, e um clique em **Seguir esta build** traz o guia.
 
 ### Quanto falta para a build final
 
@@ -48,7 +74,7 @@ A aba Progresso reúne as etapas, os notáveis que faltam e o que fazer em segui
 1. Baixe o [Path-Forge-Instalador.exe](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) e abra.
 2. Se o Windows mostrar um aviso, clique em **Mais informações** e em **Executar assim mesmo**. Ele aparece porque o instalador ainda não tem assinatura digital.
 3. Cole o link do seu guia no alto da janela e clique em **Seguir guia**.
-4. Já jogou uma parte? Abra a etapa em que você está e clique em **Já tenho tudo até aqui**.
+4. Já jogou uma parte? Clique em **Ler meu personagem**, ou diga o seu nível no alto da janela.
 5. No jogo, use o modo **Windowed Fullscreen** (Options › Graphics › Display Mode).
 
 Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner e escolha **Path Forge - próximos pontos**.
@@ -59,9 +85,11 @@ O Path Forge procura versão nova ao abrir e a cada 4 horas. Quando sai uma, apa
 
 ## Atalhos
 
+Dá para trocar cada um nos Ajustes.
+
 | Atalho | O que faz |
 |---|---|
-| `Ctrl` + `Alt` + `T` | Mostra ou esconde o quadro em cima do jogo |
+| `Ctrl` + `Alt` + `T` | Mostra ou esconde o Path Forge em cima do jogo |
 | `Ctrl` + `Alt` + `J` | Marca o ponto atual como feito |
 | `Ctrl` + `Alt` + `K` | Desfaz a última marcação |
 
@@ -71,19 +99,22 @@ O Path Forge procura versão nova ao abrir e a cada 4 horas. Quando sai uma, apa
 - o `Client.txt`, registro que o próprio jogo grava;
 - a pasta `BuildPlanner`, feita para guias de fora.
 
-**Na internet:** a página do guia que você colar e o GitHub, para procurar versão nova.
+**Na internet:** a página do guia que você colar, o Mobalytics ou o Maxroll na aba Builds, a página pública do seu personagem no poe.ninja (só quando você pede) e o GitHub, para procurar versão nova.
 
-**O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede conta nem senha.
+**O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
 
 A Grinding Gear Games não aprova programas de terceiros. Usar o Path Forge é uma decisão sua.
 
 ## Dúvidas
 
-**O quadro não aparece em cima do jogo.**
+**O ícone não aparece em cima do jogo.**
 Confira se há um guia aberto, se o jogo está em Windowed Fullscreen e se a opção **Mostrar em cima do jogo** está ligada nos Ajustes.
 
 **Coloquei um ponto e ele não avançou.**
 Veja no rodapé se o registro do jogo foi encontrado. Se não foi, clique em **Escolher** e aponte para o arquivo `Client.txt`, na pasta `logs` do jogo.
+
+**Os pontos livres não batem com o jogo.**
+O jogo não registra em que set cada ponto entrou. Clique em **Não bate com o jogo?** e copie os números do alto da árvore.
 
 **Fechei a janela, mas ele continua aberto.**
 Ele fica perto do relógio do Windows. Para fechar de vez, clique com o botão direito no ícone e em **Sair**.
@@ -93,7 +124,7 @@ Conte na aba [Issues](https://github.com/vantera-dev/path-forge/issues), de pref
 
 ## Créditos
 
-Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Fonte Inter (SIL OFL 1.1). Feito com Electron, electron-updater e qrcode-generator (MIT). A ideia do quadro que acompanha o `Client.txt` veio do [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato), do Buzi.
+Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Árvore do Atlas e textos em português: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Arte do Atlas: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). A arte e os textos do jogo são da Grinding Gear Games. Fontes Inter e Cinzel (SIL OFL 1.1). Feito com Electron, electron-updater e qrcode-generator (MIT). A ideia do quadro que acompanha o `Client.txt` veio do [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato), do Buzi.
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 

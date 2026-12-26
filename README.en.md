@@ -4,7 +4,8 @@
 
 <p align="center">
   <b>The next point in your build, right on top of the game.</b><br>
-  Paste a guide link and Path Forge shows what to allocate now, one point at a time.
+  Paste a guide link and Path Forge shows what to allocate now, one point at a time.<br>
+  <b>In English and Brazilian Portuguese.</b>
 </p>
 
 <p align="center">
@@ -13,12 +14,10 @@
 
 <p align="center"><a href="README.md">Português</a> | <b>English</b></p>
 
-> The app interface is currently in Brazilian Portuguese only.
-
 ---
 
 <p align="center">
-  <img src="imagens/ponto.png" alt="Path Forge window with the passive tree, the guide stages and the next point" width="900">
+  <img src="imagens/ponto-en.png" alt="Path Forge window with the passive tree, the guide stages and the next point" width="900">
 </p>
 
 ## What it does
@@ -27,20 +26,45 @@
 - **Puts everything in order.** Passives, ascendancy, gems and items are grouped by stage, from campaign to endgame.
 - **Follows your game.** When you allocate a point in game, it moves on to the next one.
 - **Tells you what to refund.** When a stage changes, it lists the points to remove first, then the ones to add.
+- **Knows where you are.** Enter your level, or paste your poe.ninja character link, and the list shows only what is left to change.
+- **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green and ascendancy is blue.
+- **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
+- **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
+- **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
 
 ### On top of the game
 
 <p align="center">
-  <img src="imagens/overlay.png" alt="Path Forge overlay with the next point and the queue" width="348">
+  <img src="imagens/overlay-en.png" alt="Path Forge overlay with the next point and the queue" width="348">
 </p>
 
-A small panel shows the current point, where it sits on the tree and what comes next.
+A small icon stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
+
+### Atlas
+
+<p align="center">
+  <img src="imagens/atlas-en.png" alt="Atlas tab with the in-game tree and the numbered path" width="900">
+</p>
+
+Pick a priority (rare monsters, currency, Tablets, Essences, Strongboxes, bosses and others) and follow the numbered path on the tree. What you take in game is marked for you.
+
+### In English and Portuguese
+
+<p align="center">
+  <img src="imagens/ponto.png" alt="The same Path Forge window, with the app in Brazilian Portuguese" width="900">
+</p>
+
+The settings have two options: the app language and your game language. Names and effects of passives, gems and classes match the language you play in.
+
+### Builds
+
+Pick a class, ascendancy and level. The Mobalytics or Maxroll build page opens inside the app, and one click on **Follow this build** brings in the guide.
 
 ### How far you are from the final build
 
 <p align="center">
-  <img src="imagens/progresso.png" alt="Progress tab with the guide stages and milestones" width="900">
+  <img src="imagens/progresso-en.png" alt="Progress tab with the guide stages and milestones" width="900">
 </p>
 
 The Progress tab brings together the stages, the notables you still need and what to do next.
@@ -49,17 +73,19 @@ The Progress tab brings together the stages, the notables you still need and wha
 
 1. Download [Path-Forge-Instalador.exe](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) and run it.
 2. If Windows shows a warning, click **More info**, then **Run anyway**. It appears because the installer isn't digitally signed yet.
-3. Paste your guide link at the top of the window and click **Seguir guia** (Follow guide).
-4. Already partway through? Open the stage you're on and click **Já tenho tudo até aqui** (I have everything up to here).
+3. Paste your guide link at the top of the window and click **Follow guide**.
+4. Already partway through? Click **Read my character**, or enter your level at the top of the window.
 5. In game, use **Windowed Fullscreen** (Options › Graphics › Display Mode).
 
-To see the points highlighted in the in-game tree, press **P**, open the Build Planner and pick **Path Forge - próximos pontos**.
+To see the points highlighted in the in-game tree, press **P**, open the Build Planner and pick **Path Forge - next points**.
 
 ## Updates
 
 Path Forge checks for a new version when it opens and every 4 hours. When there is one, a button appears at the top of the window. It only downloads and installs if you confirm, and your guides stay saved. Changes are listed in the **Hotfix** tab and on the [releases page](https://github.com/vantera-dev/path-forge/releases).
 
 ## Shortcuts
+
+You can change each one in the settings.
 
 | Shortcut | What it does |
 |---|---|
@@ -73,29 +99,32 @@ Path Forge checks for a new version when it opens and every 4 hours. When there 
 - `Client.txt`, the log the game itself writes;
 - the `BuildPlanner` folder, made for third-party guides.
 
-**Online:** the guide page you paste, and GitHub to check for new versions.
+**Online:** the guide page you paste, Mobalytics or Maxroll in the Builds tab, your public character page on poe.ninja (only when you ask) and GitHub to check for new versions.
 
-**What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for an account or password.
+**What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
 
 Grinding Gear Games doesn't approve third-party programs. Using Path Forge is your decision.
 
 ## Questions
 
-**The overlay doesn't show up.**
-Check that a guide is open, the game is in Windowed Fullscreen and **Mostrar em cima do jogo** (Show on top of the game) is on in the settings.
+**The icon doesn't show up over the game.**
+Check that a guide is open, the game is in Windowed Fullscreen and **Show on top of the game** is on in the settings.
 
 **I allocated a point and it didn't move on.**
-Check the bottom bar to see whether the game log was found. If not, click **Escolher** (Choose) and select `Client.txt` in the game's `logs` folder.
+Check the bottom bar to see whether the game log was found. If not, click **Choose** and select `Client.txt` in the game's `logs` folder.
+
+**The free points don't match the game.**
+The game doesn't log which set each point went into. Click **Does not match the game?** and copy the numbers from the top of the tree.
 
 **I closed the window but it's still running.**
-It stays in the Windows system tray. To quit, right-click the icon and choose **Sair** (Quit).
+It stays in the Windows system tray. To quit, right-click the icon and choose **Quit**.
 
 **I found a bug or have an idea.**
 Open an [issue](https://github.com/vantera-dev/path-forge/issues), ideally with the guide link and a screenshot.
 
 ## Credits
 
-Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Inter typeface (SIL OFL 1.1). Built with Electron, electron-updater and qrcode-generator (MIT). The idea of an overlay that follows `Client.txt` came from [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato) by Buzi.
+Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Atlas tree and Portuguese texts: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Atlas art: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). Game art and texts belong to Grinding Gear Games. Inter and Cinzel typefaces (SIL OFL 1.1). Built with Electron, electron-updater and qrcode-generator (MIT). The idea of an overlay that follows `Client.txt` came from [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato) by Buzi.
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 
