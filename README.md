@@ -43,6 +43,8 @@
 
 Um ícone pequeno fica sobre o jogo. Clique nele para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
 
+Os botões do alto funcionam como os de qualquer janela: **minimizar** volta para o ícone, o **quadrado** abre o programa inteiro e o **X** fecha tudo, até o ícone (o atalho traz de volta). O **teclado** abre a troca de atalhos, e a **seta** deixa só o próximo ponto.
+
 ### Atlas
 
 <p align="center">

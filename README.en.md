@@ -43,6 +43,8 @@
 
 A small icon stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
+The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
+
 ### Atlas
 
 <p align="center">
