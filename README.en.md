@@ -12,6 +12,8 @@
   <a href="https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe"><img src="imagens/download.png" alt="Download for Windows" width="240"></a>
 </p>
 
+<p align="center">Already using Path Forge? <a href="#how-to-update">Update from inside the app</a>, no need to download it here again.</p>
+
 <p align="center"><a href="README.md">Português</a> | <b>English</b></p>
 
 ---
@@ -79,9 +81,21 @@ The Progress tab brings together the stages, the notables you still need and wha
 
 To see the points highlighted in the in-game tree, press **P**, open the Build Planner and pick **Path Forge - next points**.
 
-## Updates
+## How to update
 
-Path Forge checks for a new version when it opens and every 4 hours. When there is one, a button appears at the top of the window. It only downloads and installs if you confirm, and your guides stay saved. Changes are listed in the **Hotfix** tab and on the [releases page](https://github.com/vantera-dev/path-forge/releases).
+**You don't need to come back here to download each version.** The app itself tells you, then downloads and installs the new version.
+
+<p align="center">
+  <img src="imagens/atualizar-en.png" alt="Path Forge window with the Update to 1.9.3 button at the top right" width="900">
+</p>
+
+1. When a new version is out, an **Update to...** button appears at the top of the window. Click it.
+2. The **Hotfix** tab opens and shows what changed. Click **Update now**.
+3. The app downloads it, closes and opens again, already updated. Your guides and points stay saved.
+
+It checks for a new version when it opens and every 4 hours. To check right away, open the **Hotfix** tab and click **Check for updates**. Nothing is downloaded until you click.
+
+If the update doesn't work, download the [installer](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) and run it over the current one: your guides stay saved too. What changed in each version is on the [releases page](https://github.com/vantera-dev/path-forge/releases).
 
 ## Shortcuts
 

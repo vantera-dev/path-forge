@@ -12,6 +12,8 @@
   <a href="https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe"><img src="imagens/baixar.png" alt="Baixar para Windows" width="240"></a>
 </p>
 
+<p align="center">Já usa o Path Forge? <a href="#como-atualizar">Atualize pelo próprio programa</a>, sem baixar de novo aqui.</p>
+
 <p align="center"><b>Português</b> | <a href="README.en.md">English</a></p>
 
 ---
@@ -79,9 +81,21 @@ A aba Progresso reúne as etapas, os notáveis que faltam e o que fazer em segui
 
 Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner e escolha **Path Forge - próximos pontos**.
 
-## Atualizações
+## Como atualizar
 
-O Path Forge procura versão nova ao abrir e a cada 4 horas. Quando sai uma, aparece um botão no alto da janela. Ele só baixa e instala se você confirmar, e seus guias continuam salvos. As mudanças ficam na aba **Hotfix** e na [página de versões](https://github.com/vantera-dev/path-forge/releases).
+**Você não precisa voltar aqui para baixar cada versão.** O próprio programa avisa, baixa e instala a versão nova.
+
+<p align="center">
+  <img src="imagens/atualizar.png" alt="Janela do Path Forge com o botão Atualizar para 1.9.3 no alto, à direita" width="900">
+</p>
+
+1. Quando sai uma versão nova, aparece o botão **Atualizar para...** no alto da janela. Clique nele.
+2. A aba **Hotfix** abre e mostra o que mudou. Clique em **Atualizar agora**.
+3. O programa baixa, fecha e abre de novo já atualizado. Seus guias e pontos continuam salvos.
+
+Ele procura versão nova ao abrir e a cada 4 horas. Para procurar na hora, vá na aba **Hotfix** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
+
+Se a atualização não funcionar, baixe o [instalador](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) e abra por cima: os guias também continuam. O que mudou em cada versão está na [página de versões](https://github.com/vantera-dev/path-forge/releases).
 
 ## Atalhos
 
