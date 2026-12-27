@@ -92,10 +92,10 @@ To see the points highlighted in the in-game tree, press **P**, open the Build P
 </p>
 
 1. When a new version is out, an **Update to...** button appears at the top of the window. Click it.
-2. The **Hotfix** tab opens and shows what changed. Click **Update now**.
+2. The **Update** tab opens and shows what changed. Click **Update now**.
 3. The app downloads it, closes and opens again, already updated. Your guides and points stay saved.
 
-It checks for a new version when it opens and every 4 hours. To check right away, open the **Hotfix** tab and click **Check for updates**. Nothing is downloaded until you click.
+It checks for a new version when it opens and every hour. To check right away, open the **Update** tab and click **Check for updates**. Nothing is downloaded until you click.
 
 If the update doesn't work, download the [installer](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) and run it over the current one: your guides stay saved too. What changed in each version is on the [releases page](https://github.com/vantera-dev/path-forge/releases).
 

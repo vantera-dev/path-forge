@@ -92,10 +92,10 @@ Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner
 </p>
 
 1. Quando sai uma versão nova, aparece o botão **Atualizar para...** no alto da janela. Clique nele.
-2. A aba **Hotfix** abre e mostra o que mudou. Clique em **Atualizar agora**.
+2. A aba **Atualização** abre e mostra o que mudou. Clique em **Atualizar agora**.
 3. O programa baixa, fecha e abre de novo já atualizado. Seus guias e pontos continuam salvos.
 
-Ele procura versão nova ao abrir e a cada 4 horas. Para procurar na hora, vá na aba **Hotfix** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
+Ele procura versão nova ao abrir e a cada hora. Para procurar na hora, vá na aba **Atualização** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
 
 Se a atualização não funcionar, baixe o [instalador](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) e abra por cima: os guias também continuam. O que mudou em cada versão está na [página de versões](https://github.com/vantera-dev/path-forge/releases).
 
