@@ -29,7 +29,7 @@
 - **Follows your game.** When you allocate a point in game, it moves on to the next one.
 - **Tells you what to refund.** When a stage changes, it lists the points to remove first, then the ones to add.
 - **Knows where you are.** Enter your level, or paste your poe.ninja character link, and the list shows only what is left to change.
-- **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green and ascendancy is blue.
+- **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green, set 3 is blue and ascendancy is purple.
 - **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
@@ -38,12 +38,26 @@
 ### On top of the game
 
 <p align="center">
-  <img src="imagens/overlay-en.png" alt="Path Forge overlay with the next point and the queue" width="348">
+  <img src="imagens/overlay-en.png" alt="Path Forge overlay with the next point and the queue" width="360">
 </p>
 
-A small icon stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
+A small compass, in the color of your ascendancy, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
 The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
+
+### Gems and equipment
+
+<p align="center">
+  <img src="imagens/gemas-en.png" alt="Gems tab, with each skill and its supports" width="900">
+</p>
+
+Each skill comes with its supports, and the level and attributes it needs. Check it off when you finish.
+
+<p align="center">
+  <img src="imagens/equipamento-en.png" alt="Equipment tab, with each piece in its slot and the tree jewels" width="900">
+</p>
+
+Each piece sits in its own slot, like in game. Next to it are the guide items and the jewel for each socket on the tree.
 
 ### Atlas
 
@@ -63,7 +77,11 @@ The settings have two options: the app language and your game language. Names an
 
 ### Builds
 
-Pick a class, ascendancy and level. The Mobalytics or Maxroll build page opens inside the app, and one click on **Follow this build** brings in the guide.
+<p align="center">
+  <img src="imagens/builds-en.png" alt="Builds tab, with the classes and ascendancies" width="900">
+</p>
+
+Pick a class, ascendancy and level. The Mobalytics, Maxroll or poe.ninja build page opens inside the app, and one click on **Follow this build** brings in the guide.
 
 ### How far you are from the final build
 
@@ -88,11 +106,11 @@ To see the points highlighted in the in-game tree, press **P**, open the Build P
 **You don't need to come back here to download each version.** The app itself tells you, then downloads and installs the new version.
 
 <p align="center">
-  <img src="imagens/atualizar-en.png" alt="Path Forge window with the Update to 1.9.3 button at the top right" width="900">
+  <img src="imagens/atualizar-en.png" alt="Path Forge window with the new version notice at the top" width="900">
 </p>
 
-1. When a new version is out, an **Update to...** button appears at the top of the window. Click it.
-2. The **Update** tab opens and shows what changed. Click **Update now**.
+1. When a new version is out, a notice appears at the top of the window. To read the changes first, click **See what changed**.
+2. Click **Update now**.
 3. The app downloads it, closes and opens again, already updated. Your guides and points stay saved.
 
 It checks for a new version when it opens and every hour. To check right away, open the **Update** tab and click **Check for updates**. Nothing is downloaded until you click.
@@ -115,7 +133,7 @@ You can change each one in the settings.
 - `Client.txt`, the log the game itself writes;
 - the `BuildPlanner` folder, made for third-party guides.
 
-**Online:** the guide page you paste, Mobalytics or Maxroll in the Builds tab, your public character page on poe.ninja (only when you ask) and GitHub to check for new versions.
+**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask) and GitHub to check for new versions.
 
 **What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
 

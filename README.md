@@ -29,7 +29,7 @@
 - **Acompanha o jogo.** Quando você coloca um ponto no jogo, ele passa sozinho para o próximo.
 - **Avisa o que tirar.** Ao trocar de etapa, mostra primeiro os pontos que saem e depois os que entram.
 - **Sabe em que ponto você está.** Diga o seu nível, ou cole o link do seu personagem no poe.ninja, e a lista mostra só o que falta mudar.
-- **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde e ascendência é azul.
+- **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde, set 3 é azul e ascendência é roxa.
 - **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
@@ -38,12 +38,26 @@
 ### Em cima do jogo
 
 <p align="center">
-  <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o próximo ponto e a fila" width="348">
+  <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o próximo ponto e a fila" width="360">
 </p>
 
-Um ícone pequeno fica sobre o jogo. Clique nele para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
+Uma bússola pequena, na cor da sua ascendência, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
 
 Os botões do alto funcionam como os de qualquer janela: **minimizar** volta para o ícone, o **quadrado** abre o programa inteiro e o **X** fecha tudo, até o ícone (o atalho traz de volta). O **teclado** abre a troca de atalhos, e a **seta** deixa só o próximo ponto.
+
+### Gemas e equipamento
+
+<p align="center">
+  <img src="imagens/gemas.png" alt="Aba Gemas, com cada habilidade e os suportes dela" width="900">
+</p>
+
+Cada habilidade vem com os suportes, o nível e os atributos que pede. Marque quando terminar.
+
+<p align="center">
+  <img src="imagens/equipamento.png" alt="Aba Equipamento, com cada peça no lugar dela e as jewels da árvore" width="900">
+</p>
+
+Cada peça fica no lugar dela, como no jogo. Ao lado estão os itens do guia e a jewel de cada encaixe da árvore.
 
 ### Atlas
 
@@ -63,7 +77,11 @@ Nos Ajustes há duas opções: o idioma do programa e o idioma do seu jogo. Os n
 
 ### Builds
 
-Escolha a classe, a ascendência e o nível. A página de builds do Mobalytics ou do Maxroll abre dentro do programa, e um clique em **Seguir esta build** traz o guia.
+<p align="center">
+  <img src="imagens/builds.png" alt="Aba Builds, com as classes e as ascendências" width="900">
+</p>
+
+Escolha a classe, a ascendência e o nível. A página de builds do Mobalytics, do Maxroll ou do poe.ninja abre dentro do programa, e um clique em **Seguir esta build** traz o guia.
 
 ### Quanto falta para a build final
 
@@ -88,11 +106,11 @@ Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner
 **Você não precisa voltar aqui para baixar cada versão.** O próprio programa avisa, baixa e instala a versão nova.
 
 <p align="center">
-  <img src="imagens/atualizar.png" alt="Janela do Path Forge com o botão Atualizar para 1.9.3 no alto, à direita" width="900">
+  <img src="imagens/atualizar.png" alt="Janela do Path Forge com o aviso de versão nova no alto" width="900">
 </p>
 
-1. Quando sai uma versão nova, aparece o botão **Atualizar para...** no alto da janela. Clique nele.
-2. A aba **Atualização** abre e mostra o que mudou. Clique em **Atualizar agora**.
+1. Quando sai uma versão nova, aparece um aviso no alto da janela. Para ler as novidades antes, clique em **Ver o que mudou**.
+2. Clique em **Atualizar agora**.
 3. O programa baixa, fecha e abre de novo já atualizado. Seus guias e pontos continuam salvos.
 
 Ele procura versão nova ao abrir e a cada hora. Para procurar na hora, vá na aba **Atualização** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
@@ -115,7 +133,7 @@ Dá para trocar cada um nos Ajustes.
 - o `Client.txt`, registro que o próprio jogo grava;
 - a pasta `BuildPlanner`, feita para guias de fora.
 
-**Na internet:** a página do guia que você colar, o Mobalytics ou o Maxroll na aba Builds, a página pública do seu personagem no poe.ninja (só quando você pede) e o GitHub, para procurar versão nova.
+**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede) e o GitHub, para procurar versão nova.
 
 **O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
 
