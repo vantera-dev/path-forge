@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Dar uma opinião ou tirar uma dúvida / Share feedback or ask a question
+    url: https://github.com/vantera-dev/path-forge/discussions
+    about: Conversa aberta, em português ou em inglês. / Open chat, in Portuguese or English.
+  - name: Discord do Path Forge / Path Forge Discord
+    url: https://discord.gg/PFxpQfu47c
+    about: Notas de atualização, dúvidas, erros e sugestões. / Patch notes, questions, bugs and ideas.
