@@ -32,7 +32,7 @@
 - **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green, set 3 is blue and ascendancy is purple.
 - **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
-- **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site.
+- **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site. Found an item? It compares it with yours.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
 
@@ -72,7 +72,13 @@ Paste your poe.ninja character link. The tab shows the resistances you are missi
   <img src="imagens/melhorar-busca-en.png" alt="An open item in the Upgrade items tab, with the minimum the new one needs and the Search upgrades button" width="900">
 </p>
 
-Open an item and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
+Choose how much to spend, minimum and maximum, open an item and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
+
+<p align="center">
+  <img src="imagens/comparar-en.png" alt="Compare with mine tab: an amulet 20% better than the current one, with what you gain and what you lose" width="900">
+</p>
+
+Found an item in the game or on the trade site? Copy its text and paste it in the **Compare with mine** tab. The app tells you how much better or worse it is than yours, what you gain and what you lose. It only reads what you copied when you paste it.
 
 ### Atlas
 

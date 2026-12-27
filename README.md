@@ -32,7 +32,7 @@
 - **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde, set 3 é azul e ascendência é roxa.
 - **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
-- **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas.
+- **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas. Achou uma peça? Ele compara com a sua.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
 
@@ -72,7 +72,13 @@ Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que fa
   <img src="imagens/melhorar-busca.png" alt="Uma peça aberta na aba Melhorar itens, com o mínimo que a nova precisa ter e o botão Buscar melhores" width="900">
 </p>
 
-Abra uma peça e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
+Escolha quanto gastar, no mínimo e no máximo, abra uma peça e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
+
+<p align="center">
+  <img src="imagens/comparar.png" alt="Aba Comparar com a minha: um amuleto 20% melhor que o atual, com o que a pessoa ganha e o que perde" width="900">
+</p>
+
+Achou uma peça no jogo ou no site de trocas? Copie o texto dela e cole na aba **Comparar com a minha**. O programa diz quanto ela é melhor ou pior que a sua, o que você ganha e o que perde. Ele só lê o que você copiou quando você cola.
 
 ### Atlas
 
