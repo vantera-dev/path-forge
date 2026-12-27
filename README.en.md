@@ -48,6 +48,7 @@ It's an estimate, and the app only reads what you copied when you paste it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
 - **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site. Found an item? It compares it with yours.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
+- **Includes an Atlas Masters guide.** Which options to take with Hilda, Jado and Doryani, with the in-game symbols.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
 
 ### On top of the game
@@ -102,11 +103,13 @@ Want a unique item with better numbers? Paste the one you found and, under **Fin
 
 Pick a priority (rare monsters, currency, Tablets, Essences, Strongboxes, bosses and others) and follow the numbered path on the tree. What you take in game is marked for you.
 
+### Atlas Masters
+
 <p align="center">
   <img src="imagens/mestres-en.png" alt="Atlas Masters tab, with Hilda, the 4 points in order and the same grid as the game" width="900">
 </p>
 
-In **Atlas Masters**, choose Hilda, Jado or Doryani and a priority: the tab shows which 4 options to take, in order, and what each one does.
+Choose Hilda, Jado or Doryani and a priority: the tab shows which 4 options to take, in order, with the symbol of each one and what it does. These aren't marked for you: click **Done**.
 
 ### In English and Portuguese
 

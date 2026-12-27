@@ -48,6 +48,7 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
 - **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas. Achou uma peça? Ele compara com a sua.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
+- **Tem guia dos Mestres do Atlas.** Quais opções pegar com a Hilda, o Jado e o Doryani, com os símbolos do jogo.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
 
 ### Em cima do jogo
@@ -102,11 +103,13 @@ Quer uma peça única com números melhores? Cole a que você achou e, em **Proc
 
 Escolha a prioridade (monstros raros, moedas, Tablets, Essências, baús, chefes e outras) e siga o caminho numerado na árvore. O que você pega no jogo se marca sozinho.
 
+### Mestres do Atlas
+
 <p align="center">
   <img src="imagens/mestres.png" alt="Aba Mestres do Atlas, com a Hilda, os 4 pontos na ordem e a grade igual à do jogo" width="900">
 </p>
 
-Em **Mestres do Atlas**, escolha Hilda, Jado ou Doryani e a prioridade: a aba mostra quais 4 opções pegar, na ordem, e o que cada uma faz.
+Escolha Hilda, Jado ou Doryani e a prioridade: a aba mostra quais 4 opções pegar, na ordem, com o símbolo de cada uma e o que ela faz. O que você pega aqui não se marca sozinho: clique em **Já peguei**.
 
 ### Em português e inglês
 
