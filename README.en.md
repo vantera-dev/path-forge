@@ -32,6 +32,7 @@
 - **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green, set 3 is blue and ascendancy is purple.
 - **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
+- **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
 
@@ -58,6 +59,20 @@ Each skill comes with its supports, and the level and attributes it needs. Check
 </p>
 
 Each piece sits in its own slot, like in game. Next to it are the guide items and the jewel for each socket on the tree.
+
+### Upgrade items
+
+<p align="center">
+  <img src="imagens/melhorar-en.png" alt="Upgrade items tab, with the character resistances, three requested modifiers and where they fit" width="900">
+</p>
+
+Paste your poe.ninja character link. The tab shows the resistances you are missing and, under **I want more**, you can ask for as many modifiers as you want, such as life, energy shield and item rarity, each with its own minimum. The app shows which items they fit on and how high they can go.
+
+<p align="center">
+  <img src="imagens/melhorar-busca-en.png" alt="An open item in the Upgrade items tab, with the minimum the new one needs and the Search upgrades button" width="900">
+</p>
+
+Open an item and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
 
 ### Atlas
 
@@ -133,7 +148,7 @@ You can change each one in the settings.
 - `Client.txt`, the log the game itself writes;
 - the `BuildPlanner` folder, made for third-party guides.
 
-**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask) and GitHub to check for new versions.
+**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
 
 **What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
 

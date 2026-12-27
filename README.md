@@ -32,6 +32,7 @@
 - **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde, set 3 é azul e ascendência é roxa.
 - **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
+- **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
 
@@ -58,6 +59,20 @@ Cada habilidade vem com os suportes, o nível e os atributos que pede. Marque qu
 </p>
 
 Cada peça fica no lugar dela, como no jogo. Ao lado estão os itens do guia e a jewel de cada encaixe da árvore.
+
+### Melhorar itens
+
+<p align="center">
+  <img src="imagens/melhorar.png" alt="Aba Melhorar itens, com as resistências do personagem, três efeitos pedidos e onde eles cabem" width="900">
+</p>
+
+Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que faltam e, em **Quero mais**, você pede quantos efeitos quiser, como vida, escudo de energia e raridade de itens, cada um com o seu mínimo. O programa mostra em quais peças eles cabem e até quanto.
+
+<p align="center">
+  <img src="imagens/melhorar-busca.png" alt="Uma peça aberta na aba Melhorar itens, com o mínimo que a nova precisa ter e o botão Buscar melhores" width="900">
+</p>
+
+Abra uma peça e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
 
 ### Atlas
 
@@ -133,7 +148,7 @@ Dá para trocar cada um nos Ajustes.
 - o `Client.txt`, registro que o próprio jogo grava;
 - a pasta `BuildPlanner`, feita para guias de fora.
 
-**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede) e o GitHub, para procurar versão nova.
+**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
 
 **O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
 
