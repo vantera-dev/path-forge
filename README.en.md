@@ -32,7 +32,7 @@
 
 Copy the item in the game or on the trade site and paste it in the **Compare with mine** tab. Right away, the app shows:
 
-- **how much better or worse it is** than the one you wear, for your character;
+- **how much better or worse it is** than the one you wear, for your character, and how much the life and defence of your whole character change;
 - **what you gain and what you lose**, and whether a resistance drops below the cap;
 - **how many sockets it has and which runes are in it.** Swap the runes and the result changes right away.
 
@@ -83,19 +83,31 @@ Each piece sits in its own slot, like in game. Next to it are the guide items an
   <img src="imagens/melhorar-en.png" alt="Upgrade items tab, with the character resistances, three requested modifiers and where they fit" width="900">
 </p>
 
-Paste your poe.ninja character link. The tab shows the resistances you are missing and, under **I want more**, you can ask for as many modifiers as you want, such as life, energy shield and item rarity, each with its own minimum and maximum. The app shows which items they fit on and how high they can go.
+Paste your poe.ninja character link. The tab shows the resistances you are missing and, under **I want more of:**, you can ask for as many modifiers as you want, such as life, energy shield and item rarity, each with its own minimum and maximum. The app shows which items they fit on and how high they can go.
 
 <p align="center">
   <img src="imagens/melhorar-busca-en.png" alt="An open item in the Upgrade items tab, with the minimum the new one needs and the Search upgrades button" width="900">
 </p>
 
-Choose how much to spend, minimum and maximum, open an item and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
+Choose how much to spend, minimum and maximum, each in the currency you want, such as 10 Chaos to 2 Divine: the app does the maths using the in-game exchange rate. Open an item, see all of its modifiers, use **More filters** if you like and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
+
+<p align="center">
+  <img src="imagens/mais-filtros-en.png" alt="More filters open inside an amulet, with two requested modifiers, the minimum for each and the item level" width="900">
+</p>
+
+Under **More filters**, inside each item, you get the trade site filters that apply to it. You can ask for any modifier in the game, with a minimum and a maximum, or say the item must not have it.
 
 <p align="center">
   <img src="imagens/comparar-igual-en.png" alt="The end of the Compare with mine tab, with Find another one like it: the unique item modifiers and the minimum for each" width="900">
 </p>
 
 Want a unique item with better numbers? Paste the one you found and, under **Find another one like it**, check the modifiers and set the minimum for each. The search opens ready on the trade site.
+
+<p align="center">
+  <img src="imagens/busca-livre-en.png" alt="Free search tab, with the item name, the type, how much to spend, two modifiers with a minimum and the site filters" width="900">
+</p>
+
+In **Free search**, look for any item in the game with every trade site filter. Type part of a modifier name and say whether the item must have it or must not have it.
 
 ### Atlas
 

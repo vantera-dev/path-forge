@@ -32,7 +32,7 @@
 
 Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha**. Na hora, o programa mostra:
 
-- **quanto ela é melhor ou pior** que a que você usa, para o seu personagem;
+- **quanto ela é melhor ou pior** que a que você usa, e quanto muda a vida e a defesa do seu personagem inteiro;
 - **o que você ganha e o que perde**, e se alguma resistência sai do teto;
 - **quantos encaixes ela tem e quais runas estão nela.** Troque as runas e a conta muda na hora.
 
@@ -83,19 +83,31 @@ Cada peça fica no lugar dela, como no jogo. Ao lado estão os itens do guia e a
   <img src="imagens/melhorar.png" alt="Aba Melhorar itens, com as resistências do personagem, três efeitos pedidos e onde eles cabem" width="900">
 </p>
 
-Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que faltam e, em **Quero mais**, você pede quantos efeitos quiser, como vida, escudo de energia e raridade de itens, cada um com o seu mínimo e o seu máximo. O programa mostra em quais peças eles cabem e até quanto.
+Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que faltam e, em **Quero mais atributos de:**, você pede quantos efeitos quiser, como vida, escudo de energia e raridade de itens, cada um com o seu mínimo e o seu máximo. O programa mostra em quais peças eles cabem e até quanto.
 
 <p align="center">
   <img src="imagens/melhorar-busca.png" alt="Uma peça aberta na aba Melhorar itens, com o mínimo que a nova precisa ter e o botão Buscar melhores" width="900">
 </p>
 
-Escolha quanto gastar, no mínimo e no máximo, abra uma peça e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
+Escolha quanto gastar, no mínimo e no máximo, cada um na moeda que quiser, como de 10 Chaos a 2 Divine: o programa faz a conta pelo câmbio do jogo. Abra uma peça, veja todos os atributos dela, use **Mais filtros** se quiser e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
+
+<p align="center">
+  <img src="imagens/mais-filtros.png" alt="Mais filtros aberto dentro de um amuleto, com dois atributos pedidos, o mínimo de cada um e o nível do item" width="900">
+</p>
+
+Em **Mais filtros**, dentro de cada peça, estão os filtros do site de trocas que servem para ela. Dá para pedir qualquer atributo do jogo, com mínimo e máximo, ou dizer que a peça não pode ter.
 
 <p align="center">
   <img src="imagens/comparar-igual.png" alt="O fim da aba Comparar com a minha, com a parte Procurar outra igual: os efeitos da peça única e o mínimo de cada um" width="900">
 </p>
 
 Quer uma peça única com números melhores? Cole a que você achou e, em **Procurar outra igual**, marque os efeitos e o mínimo de cada um. A busca abre pronta no site de trocas.
+
+<p align="center">
+  <img src="imagens/busca-livre.png" alt="Aba Busca livre, com o nome do item, o tipo, quanto gastar, dois atributos com mínimo e os filtros do site" width="900">
+</p>
+
+Na **Busca livre**, procure qualquer item do jogo, com todos os filtros do site de trocas. Escreva um pedaço do nome de um atributo e diga se o item tem que ter ou não pode ter.
 
 ### Atlas
 
