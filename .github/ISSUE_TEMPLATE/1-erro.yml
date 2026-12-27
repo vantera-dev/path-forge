@@ -1,0 +1,33 @@
+name: Avisar um erro / Report a bug
+description: Algo não funcionou como deveria / Something didn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Pode escrever em português ou em inglês. Esta página é pública: não coloque senha nem dados pessoais.
+
+        Thanks for reporting! Write in Portuguese or English. This page is public: don't include passwords or personal data.
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Conte o que você fez, o que apareceu e o que esperava. / Tell us what you did, what showed up and what you expected.
+    validations:
+      required: true
+  - type: input
+    id: guia
+    attributes:
+      label: Link do guia / Guide link
+      placeholder: https://
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Path Forge / Path Forge version
+      description: Aparece na aba Atualização. / It's in the Update tab.
+      placeholder: 2.2.2
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto da tela / Screenshot
+      description: Arraste a imagem para cá. Confira antes se não aparece nada pessoal. / Drag the image here. Check first that it shows nothing personal.

@@ -1,0 +1,20 @@
+name: Sugerir uma melhoria / Suggest an improvement
+description: Uma ideia para deixar o Path Forge melhor / An idea to make Path Forge better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a sua ideia? / What's your idea?
+      description: Pode escrever em português ou em inglês. / Write in Portuguese or English.
+    validations:
+      required: true
+  - type: textarea
+    id: ajuda
+    attributes:
+      label: Como isso ajudaria você? / How would it help you?
+  - type: textarea
+    id: exemplo
+    attributes:
+      label: Exemplo ou foto / Example or screenshot
+      description: Se tiver, arraste a imagem para cá. / If you have one, drag the image here.
