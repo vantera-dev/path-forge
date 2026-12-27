@@ -22,6 +22,20 @@
   <img src="imagens/ponto-en.png" alt="Path Forge window with the passive tree, the guide stages and the next point" width="900">
 </p>
 
+## Found an item? See if it beats yours
+
+<p align="center">
+  <img src="imagens/comparar-en.png" alt="Compare with mine tab: a Morior Invictus with 4 runes, 58% better than the current body armour, with what you gain and what you lose" width="900">
+</p>
+
+Copy the item in the game or on the trade site and paste it in the **Compare with mine** tab. Right away, the app shows:
+
+- **how much better or worse it is** than the one you wear, for your character;
+- **what you gain and what you lose**, and whether a resistance drops below the cap;
+- **how many sockets it has and which runes are in it.** Swap the runes and the result changes right away.
+
+It's an estimate, and the app only reads what you copied when you paste it.
+
 ## What it does
 
 - **Reads the guide for you.** Works with Mobalytics and Maxroll links, `.build` files and Path of Building codes.
@@ -66,7 +80,7 @@ Each piece sits in its own slot, like in game. Next to it are the guide items an
   <img src="imagens/melhorar-en.png" alt="Upgrade items tab, with the character resistances, three requested modifiers and where they fit" width="900">
 </p>
 
-Paste your poe.ninja character link. The tab shows the resistances you are missing and, under **I want more**, you can ask for as many modifiers as you want, such as life, energy shield and item rarity, each with its own minimum. The app shows which items they fit on and how high they can go.
+Paste your poe.ninja character link. The tab shows the resistances you are missing and, under **I want more**, you can ask for as many modifiers as you want, such as life, energy shield and item rarity, each with its own minimum and maximum. The app shows which items they fit on and how high they can go.
 
 <p align="center">
   <img src="imagens/melhorar-busca-en.png" alt="An open item in the Upgrade items tab, with the minimum the new one needs and the Search upgrades button" width="900">
@@ -75,10 +89,10 @@ Paste your poe.ninja character link. The tab shows the resistances you are missi
 Choose how much to spend, minimum and maximum, open an item and click **Search upgrades**: the official trade site opens in your browser with the filters already set, keeping the resistances you have capped. The values are an estimate, and buying is up to you.
 
 <p align="center">
-  <img src="imagens/comparar-en.png" alt="Compare with mine tab: an amulet 20% better than the current one, with what you gain and what you lose" width="900">
+  <img src="imagens/comparar-igual-en.png" alt="The end of the Compare with mine tab, with Find another one like it: the unique item modifiers and the minimum for each" width="900">
 </p>
 
-Found an item in the game or on the trade site? Copy its text and paste it in the **Compare with mine** tab. The app tells you how much better or worse it is than yours, what you gain and what you lose. It only reads what you copied when you paste it.
+Want a unique item with better numbers? Paste the one you found and, under **Find another one like it**, check the modifiers and set the minimum for each. The search opens ready on the trade site.
 
 ### Atlas
 
@@ -87,6 +101,12 @@ Found an item in the game or on the trade site? Copy its text and paste it in th
 </p>
 
 Pick a priority (rare monsters, currency, Tablets, Essences, Strongboxes, bosses and others) and follow the numbered path on the tree. What you take in game is marked for you.
+
+<p align="center">
+  <img src="imagens/mestres-en.png" alt="Atlas Masters tab, with Hilda, the 4 points in order and the same grid as the game" width="900">
+</p>
+
+In **Atlas Masters**, choose Hilda, Jado or Doryani and a priority: the tab shows which 4 options to take, in order, and what each one does.
 
 ### In English and Portuguese
 

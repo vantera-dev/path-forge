@@ -22,6 +22,20 @@
   <img src="imagens/ponto.png" alt="Janela do Path Forge com a árvore de passivas, as etapas do guia e o próximo ponto" width="900">
 </p>
 
+## Achou uma peça? Veja se ela é melhor que a sua
+
+<p align="center">
+  <img src="imagens/comparar.png" alt="Aba Comparar com a minha: um Morior Invictus com 4 runas, 58% melhor que o peitoral atual, com o que a pessoa ganha e o que perde" width="900">
+</p>
+
+Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha**. Na hora, o programa mostra:
+
+- **quanto ela é melhor ou pior** que a que você usa, para o seu personagem;
+- **o que você ganha e o que perde**, e se alguma resistência sai do teto;
+- **quantos encaixes ela tem e quais runas estão nela.** Troque as runas e a conta muda na hora.
+
+É uma estimativa, e o programa só lê o que você copiou quando você cola.
+
 ## O que ele faz
 
 - **Lê o guia para você.** Aceita links do Mobalytics e do Maxroll, arquivos `.build` e códigos do Path of Building.
@@ -66,7 +80,7 @@ Cada peça fica no lugar dela, como no jogo. Ao lado estão os itens do guia e a
   <img src="imagens/melhorar.png" alt="Aba Melhorar itens, com as resistências do personagem, três efeitos pedidos e onde eles cabem" width="900">
 </p>
 
-Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que faltam e, em **Quero mais**, você pede quantos efeitos quiser, como vida, escudo de energia e raridade de itens, cada um com o seu mínimo. O programa mostra em quais peças eles cabem e até quanto.
+Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que faltam e, em **Quero mais**, você pede quantos efeitos quiser, como vida, escudo de energia e raridade de itens, cada um com o seu mínimo e o seu máximo. O programa mostra em quais peças eles cabem e até quanto.
 
 <p align="center">
   <img src="imagens/melhorar-busca.png" alt="Uma peça aberta na aba Melhorar itens, com o mínimo que a nova precisa ter e o botão Buscar melhores" width="900">
@@ -75,10 +89,10 @@ Cole o link do seu personagem no poe.ninja. A aba mostra as resistências que fa
 Escolha quanto gastar, no mínimo e no máximo, abra uma peça e clique em **Buscar melhores**: o site oficial de trocas abre no seu navegador com os filtros prontos, sem perder as resistências que você já tem no teto. Os valores são uma estimativa, e a compra é com você.
 
 <p align="center">
-  <img src="imagens/comparar.png" alt="Aba Comparar com a minha: um amuleto 20% melhor que o atual, com o que a pessoa ganha e o que perde" width="900">
+  <img src="imagens/comparar-igual.png" alt="O fim da aba Comparar com a minha, com a parte Procurar outra igual: os efeitos da peça única e o mínimo de cada um" width="900">
 </p>
 
-Achou uma peça no jogo ou no site de trocas? Copie o texto dela e cole na aba **Comparar com a minha**. O programa diz quanto ela é melhor ou pior que a sua, o que você ganha e o que perde. Ele só lê o que você copiou quando você cola.
+Quer uma peça única com números melhores? Cole a que você achou e, em **Procurar outra igual**, marque os efeitos e o mínimo de cada um. A busca abre pronta no site de trocas.
 
 ### Atlas
 
@@ -87,6 +101,12 @@ Achou uma peça no jogo ou no site de trocas? Copie o texto dela e cole na aba *
 </p>
 
 Escolha a prioridade (monstros raros, moedas, Tablets, Essências, baús, chefes e outras) e siga o caminho numerado na árvore. O que você pega no jogo se marca sozinho.
+
+<p align="center">
+  <img src="imagens/mestres.png" alt="Aba Mestres do Atlas, com a Hilda, os 4 pontos na ordem e a grade igual à do jogo" width="900">
+</p>
+
+Em **Mestres do Atlas**, escolha Hilda, Jado ou Doryani e a prioridade: a aba mostra quais 4 opções pegar, na ordem, e o que cada uma faz.
 
 ### Em português e inglês
 
