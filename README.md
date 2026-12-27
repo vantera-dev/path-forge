@@ -14,6 +14,8 @@
 
 <p align="center">Já usa o Path Forge? <a href="#como-atualizar">Atualize pelo próprio programa</a>, sem baixar de novo aqui.</p>
 
+<p align="center"><a href="https://discord.gg/PFxpQfu47c">Discord</a> | <a href="https://github.com/vantera-dev/path-forge/issues/new/choose">Avisar um erro</a> | <a href="https://github.com/vantera-dev/path-forge/discussions">Dar uma opinião</a></p>
+
 <p align="center"><b>Português</b> | <a href="README.en.md">English</a></p>
 
 ---
@@ -198,7 +200,16 @@ O jogo não registra em que set cada ponto entrou. Clique em **Não bate com o j
 Ele fica perto do relógio do Windows. Para fechar de vez, clique com o botão direito no ícone e em **Sair**.
 
 **Achei um problema ou tenho uma ideia.**
-Conte na aba [Issues](https://github.com/vantera-dev/path-forge/issues), de preferência com o link do guia e uma foto da tela.
+Veja [Opine e avise erros](#opine-e-avise-erros).
+
+## Opine e avise erros
+
+- **Algo deu errado?** [Avise o erro](https://github.com/vantera-dev/path-forge/issues/new/choose), de preferência com o link do guia e uma foto da tela.
+- **Tem uma ideia?** [Sugira uma melhoria](https://github.com/vantera-dev/path-forge/issues/new/choose).
+- **Quer conversar ou tirar uma dúvida?** Use a aba [Discussions](https://github.com/vantera-dev/path-forge/discussions).
+- **Prefere o Discord?** [Entre no servidor](https://discord.gg/PFxpQfu47c): tem notas de atualização, dúvidas, erros e sugestões.
+
+No GitHub, precisa de uma conta grátis para escrever. Tudo o que você publica lá é público: não coloque senha nem dados pessoais.
 
 ## Créditos
 

@@ -14,6 +14,8 @@
 
 <p align="center">Already using Path Forge? <a href="#how-to-update">Update from inside the app</a>, no need to download it here again.</p>
 
+<p align="center"><a href="https://discord.gg/PFxpQfu47c">Discord</a> | <a href="https://github.com/vantera-dev/path-forge/issues/new/choose">Report a bug</a> | <a href="https://github.com/vantera-dev/path-forge/discussions">Share feedback</a></p>
+
 <p align="center"><a href="README.md">Português</a> | <b>English</b></p>
 
 ---
@@ -198,7 +200,16 @@ The game doesn't log which set each point went into. Click **Does not match the 
 It stays in the Windows system tray. To quit, right-click the icon and choose **Quit**.
 
 **I found a bug or have an idea.**
-Open an [issue](https://github.com/vantera-dev/path-forge/issues), ideally with the guide link and a screenshot.
+See [Feedback and bugs](#feedback-and-bugs).
+
+## Feedback and bugs
+
+- **Something went wrong?** [Report the bug](https://github.com/vantera-dev/path-forge/issues/new/choose), ideally with the guide link and a screenshot.
+- **Got an idea?** [Suggest an improvement](https://github.com/vantera-dev/path-forge/issues/new/choose).
+- **Want to chat or ask a question?** Use the [Discussions](https://github.com/vantera-dev/path-forge/discussions) tab.
+- **Prefer Discord?** [Join the server](https://discord.gg/PFxpQfu47c): it has patch notes, questions, bugs and ideas.
+
+On GitHub, you need a free account to post. Everything you post there is public: don't include passwords or personal data.
 
 ## Credits
 
