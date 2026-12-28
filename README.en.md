@@ -48,9 +48,7 @@ It's an estimate, and the app only reads what you copied when you paste it.
 - **Uses the game's colors.** Normal is gold, set 1 is red, set 2 is green, set 3 is blue and ascendancy is purple.
 - **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
-- **Helps you upgrade your items.** Tells you when a resistance is low, shows what to replace and opens a ready-made search on the official trade site. Found an item? It compares it with yours.
-- **Shows what you skipped in the campaign.** Set points, Spirit, resistances and life that the story gives you for good, act by act.
-- **Checks your waystone.** Tells you which map modifiers are dangerous for your character.
+- **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site. Found an item? It compares it with yours.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
 - **Includes an Atlas Masters guide.** Which options to take with Hilda, Jado and Doryani, with the in-game symbols.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
@@ -64,6 +62,43 @@ It's an estimate, and the app only reads what you copied when you paste it.
 A small compass, in the color of your ascendancy, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
 The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
+
+### Blacksmith
+
+<p align="center">
+  <img src="imagens/ferreiro-en.png" alt="Chat with the Blacksmith: the person asks to upgrade the gloves, and it shows the item and asks if it is the right one" width="900">
+</p>
+
+The Blacksmith sits in the corner of the screen, in every part of the app. Type or say what you want:
+
+- **"helmet with 60 life and 30 chaos res, up to 2 divines":** it opens the ready-made search on the official trade site;
+- **"upgrade my gloves":** it shows the item you wear and what you can gain on it;
+- **"where is the King in the Mists?":** it answers and opens the right part of the app;
+- **"I found a bug":** it writes the message for Discord, and you are the one who sends it.
+
+### Character
+
+<p align="center">
+  <img src="imagens/personagem-en.png" alt="Character tab, with resistances, defences, attributes, tree, skills and the guide it follows" width="900">
+</p>
+
+Paste the link to your character on poe.ninja and see its tree, gems and items in one place, with or without a guide. You can keep several characters: each one keeps its own points and its own guide.
+
+### Campaign
+
+<p align="center">
+  <img src="imagens/campanha-en.png" alt="Campaign tab, with the quests of each act and what each one gives" width="900">
+</p>
+
+Every permanent reward from the story, act by act. Check off what you have done and see what you missed.
+
+### Waystones
+
+<p align="center">
+  <img src="imagens/pedras-guia-en.png" alt="Waystones tab, showing what is dangerous in a waystone pasted from the game" width="900">
+</p>
+
+Copy the waystone in game with Ctrl+C and click **Paste waystone**: the tab shows what is dangerous for your character before you open the map.
 
 ### Gems and equipment
 
@@ -80,12 +115,6 @@ Each skill comes with its supports, and the level and attributes it needs. Check
 Each piece sits in its own slot, like in game. Next to it are the guide items and the jewel for each socket on the tree.
 
 ### Upgrade items
-
-<p align="center">
-  <img src="imagens/avisos-en.png" alt="Upgrade items tab with two warnings: low cold and chaos resistance, the items that do not help and the button that shows what to replace" width="900">
-</p>
-
-The tab tells you by itself when a resistance or attribute is low, and which items give you none of it. Click **See what to replace**: it shows the item, what can go in exchange and opens a ready-made search.
 
 <p align="center">
   <img src="imagens/melhorar-en.png" alt="Upgrade items tab, with the character resistances, three requested modifiers and where they fit" width="900">
@@ -116,28 +145,6 @@ Want a unique item with better numbers? Paste the one you found and, under **Fin
 </p>
 
 In **Free search**, look for any item in the game with every trade site filter. Type part of a modifier name and say whether the item must have it or must not have it.
-
-<p align="center">
-  <img src="imagens/no-bau-en.png" alt="In the stash tab, with the missing modifiers, the ready-made search text and the copy button" width="900">
-</p>
-
-You may already own a good one. The **In the stash** tab writes a text with what you are missing: paste it in the stash or vendor search, inside the game, and it highlights the items that fit.
-
-### Campaign
-
-<p align="center">
-  <img src="imagens/campanha-en.png" alt="Campaign tab, with the set points, Spirit and other bonuses of each act" width="900">
-</p>
-
-Everything the story gives you for good that is easy to skip, act by act. Check what you have and use **Only what is missing** to see where to go back.
-
-### Waystones
-
-<p align="center">
-  <img src="imagens/waystone-en.png" alt="Waystones tab, with the modifiers split into danger, careful and fine" width="900">
-</p>
-
-In game, hover the waystone and press `Ctrl` + `C`. Then click **Paste waystone**: the tab shows what is dangerous for your character, and why, before you open the map.
 
 ### Atlas
 
@@ -184,7 +191,7 @@ The Progress tab brings together the stages, the notables you still need and wha
 1. Download [Path-Forge-Instalador.exe](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) and run it.
 2. If Windows shows a warning, click **More info**, then **Run anyway**. It appears because the installer isn't digitally signed yet.
 3. Paste your guide link at the top of the window and click **Follow guide**.
-4. Already partway through? Click **Add my character**, or enter your level at the top of the window.
+4. Already partway through? Click **Read my character**, or enter your level at the top of the window.
 5. In game, use **Windowed Fullscreen** (Options › Graphics › Display Mode).
 
 To see the points highlighted in the in-game tree, press **P**, open the Build Planner and pick **Path Forge - next points**.
@@ -221,9 +228,7 @@ You can change each one in the settings.
 - `Client.txt`, the log the game itself writes;
 - the `BuildPlanner` folder, made for third-party guides.
 
-**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask), the public in-game currency rates and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
-
-**When you click Paste:** it reads the text of the item or waystone you copied.
+**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
 
 **What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
 
@@ -254,18 +259,6 @@ See [Feedback and bugs](#feedback-and-bugs).
 - **Prefer Discord?** [Join the server](https://discord.gg/PFxpQfu47c): it has patch notes, questions, bugs and ideas.
 
 On GitHub, you need a free account to post. Everything you post there is public: don't include passwords or personal data.
-
-## Who makes it
-
-Hi, I'm **Ryan Scarcela Cidrão**, 24. I was born in Tauá, Ceará, and I've lived in Areado, Minas Gerais, Brazil, for over 18 years. I'm a former Physical Education student, I own **RC iPhones**, an iPhone store, and I'm a developer in development.
-
-**Why I made Path Forge.** I missed having a clear guide: where to go next, and what to do when you have spare points but can't reach where the guide wants you yet. Most guides don't show that, or they hide it. Atlas advice was scattered and hard to find too.
-
-I also used AI a lot to buy my items, and it stressed me out because it wasn't working: I had to teach it everything first. In Path Forge, that part is already done.
-
-It isn't perfect, and it has bugs. We're here to fix them: [report a bug](https://github.com/vantera-dev/path-forge/issues/new/choose) or talk to us on [Discord](https://discord.gg/PFxpQfu47c).
-
-Instagram: [@ryann.cidrao](https://www.instagram.com/ryann.cidrao)
 
 ## Credits
 
