@@ -48,7 +48,9 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 - **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde, set 3 é azul e ascendência é roxa.
 - **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
-- **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas. Achou uma peça? Ele compara com a sua.
+- **Ajuda a melhorar os itens.** Avisa quando uma resistência está baixa, mostra o que trocar e abre a busca pronta no site oficial de trocas. Achou uma peça? Ele compara com a sua.
+- **Mostra o que você pulou na campanha.** Pontos de set, Espírito, resistências e vida que a história dá para sempre, ato por ato.
+- **Confere a pedra-guia.** Diz quais efeitos do mapa são perigosos para o seu personagem.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
 - **Tem guia dos Mestres do Atlas.** Quais opções pegar com a Hilda, o Jado e o Doryani, com os símbolos do jogo.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
@@ -80,6 +82,12 @@ Cada peça fica no lugar dela, como no jogo. Ao lado estão os itens do guia e a
 ### Melhorar itens
 
 <p align="center">
+  <img src="imagens/avisos.png" alt="Aba Melhorar itens com dois avisos: resistência a frio e a caos baixas, as peças que não ajudam e o botão Ver o que trocar" width="900">
+</p>
+
+A aba avisa sozinha quando uma resistência ou um atributo está baixo e diz quais peças não dão nada disso. Clique em **Ver o que trocar**: ela mostra a peça, o que pode sair no lugar e abre a busca pronta.
+
+<p align="center">
   <img src="imagens/melhorar.png" alt="Aba Melhorar itens, com as resistências do personagem, três efeitos pedidos e onde eles cabem" width="900">
 </p>
 
@@ -108,6 +116,28 @@ Quer uma peça única com números melhores? Cole a que você achou e, em **Proc
 </p>
 
 Na **Busca livre**, procure qualquer item do jogo, com todos os filtros do site de trocas. Escreva um pedaço do nome de um atributo e diga se o item tem que ter ou não pode ter.
+
+<p align="center">
+  <img src="imagens/no-bau.png" alt="Aba No baú, com os efeitos que faltam, o texto de busca pronto e o botão Copiar busca" width="900">
+</p>
+
+Talvez a peça boa já esteja com você. A aba **No baú** monta um texto com o que falta: cole na busca do baú ou do vendedor, dentro do jogo, e ele destaca as peças que servem.
+
+### Campanha
+
+<p align="center">
+  <img src="imagens/campanha.png" alt="Aba Campanha, com os pontos de set, o Espírito e os outros bônus de cada ato" width="900">
+</p>
+
+Tudo o que a história dá para sempre e é fácil de pular, ato por ato. Marque o que já pegou e use **Só o que falta** para ver onde voltar.
+
+### Pedras-guia
+
+<p align="center">
+  <img src="imagens/waystone.png" alt="Aba Pedras-guia, com os efeitos separados em perigo, atenção e tranquilo" width="900">
+</p>
+
+No jogo, passe o mouse na pedra-guia e aperte `Ctrl` + `C`. Depois clique em **Colar pedra-guia**: a aba mostra o que é perigoso para o seu personagem, e por quê, antes de você abrir o mapa.
 
 ### Atlas
 
@@ -154,7 +184,7 @@ A aba Progresso reúne as etapas, os notáveis que faltam e o que fazer em segui
 1. Baixe o [Path-Forge-Instalador.exe](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) e abra.
 2. Se o Windows mostrar um aviso, clique em **Mais informações** e em **Executar assim mesmo**. Ele aparece porque o instalador ainda não tem assinatura digital.
 3. Cole o link do seu guia no alto da janela e clique em **Seguir guia**.
-4. Já jogou uma parte? Clique em **Ler meu personagem**, ou diga o seu nível no alto da janela.
+4. Já jogou uma parte? Clique em **Adicionar meu personagem**, ou diga o seu nível no alto da janela.
 5. No jogo, use o modo **Windowed Fullscreen** (Options › Graphics › Display Mode).
 
 Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner e escolha **Path Forge - próximos pontos**.
@@ -171,7 +201,7 @@ Para ver os pontos acesos na árvore do jogo, aperte **P**, abra o Build Planner
 2. Clique em **Atualizar agora**.
 3. O programa baixa, fecha e abre de novo já atualizado. Seus guias e pontos continuam salvos.
 
-Ele procura versão nova ao abrir e a cada hora. Para procurar na hora, vá na aba **Atualização** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
+Ele procura versão nova ao abrir e a cada 30 minutos. Para procurar na hora, vá na aba **Atualização** e clique em **Procurar atualização**. Nada é baixado sem você clicar.
 
 Se a atualização não funcionar, baixe o [instalador](https://github.com/vantera-dev/path-forge/releases/latest/download/Path-Forge-Instalador.exe) e abra por cima: os guias também continuam. O que mudou em cada versão está na [página de versões](https://github.com/vantera-dev/path-forge/releases).
 
@@ -191,7 +221,9 @@ Dá para trocar cada um nos Ajustes.
 - o `Client.txt`, registro que o próprio jogo grava;
 - a pasta `BuildPlanner`, feita para guias de fora.
 
-**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
+**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede), a cotação pública das moedas do jogo e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
+
+**Quando você clica em Colar:** ele lê o texto da peça ou da pedra-guia que você copiou.
 
 **O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
 
@@ -222,6 +254,18 @@ Veja [Opine e avise erros](#opine-e-avise-erros).
 - **Prefere o Discord?** [Entre no servidor](https://discord.gg/PFxpQfu47c): tem notas de atualização, dúvidas, erros e sugestões.
 
 No GitHub, precisa de uma conta grátis para escrever. Tudo o que você publica lá é público: não coloque senha nem dados pessoais.
+
+## Quem faz
+
+Oi, eu sou o **Ryan Scarcela Cidrão**, tenho 24 anos. Nasci em Tauá, no Ceará, e moro em Areado, Minas Gerais, há mais de 18 anos. Já fui estudante de Educação Física, sou dono da **RC iPhones** e sou um desenvolvedor em desenvolvimento.
+
+**Por que criei o Path Forge.** Eu sentia falta de um guia claro: para onde ir agora, e o que fazer quando sobra ponto e você ainda não chega aonde o guia manda. A maioria dos guias não mostra isso, ou esconde. O Atlas também ficava espalhado, difícil de achar.
+
+Eu também usava bastante inteligência artificial para comprar meus itens, e me estressei, porque não dava certo: eu tinha que ensinar tudo para ela antes. No Path Forge, isso já vem pronto.
+
+Ele não é perfeito e tem erros. A gente está aqui para corrigir: [avise o erro](https://github.com/vantera-dev/path-forge/issues/new/choose) ou fale com a gente no [Discord](https://discord.gg/PFxpQfu47c).
+
+Instagram: [@ryann.cidrao](https://www.instagram.com/ryann.cidrao)
 
 ## Créditos
 
