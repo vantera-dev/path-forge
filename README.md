@@ -228,7 +228,7 @@ Dá para trocar cada um nos Ajustes.
 - o `Client.txt`, registro que o próprio jogo grava;
 - a pasta `BuildPlanner`, feita para guias de fora.
 
-**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
+**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede), as notícias oficiais do jogo na Steam (na aba Início), o câmbio de moedas que a GGG publica para aplicativos (em Melhorar itens) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
 
 **O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
 

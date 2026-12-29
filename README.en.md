@@ -228,7 +228,7 @@ You can change each one in the settings.
 - `Client.txt`, the log the game itself writes;
 - the `BuildPlanner` folder, made for third-party guides.
 
-**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
+**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask), the official game news on Steam (in the Home tab), the currency exchange rates GGG publishes for apps (in Upgrade items) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
 
 **What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
 
