@@ -56,10 +56,29 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 ### Em cima do jogo
 
 <p align="center">
-  <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o próximo ponto e a fila" width="360">
+  <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o menu na lateral, o próximo ponto e a fila" width="400">
 </p>
 
 Uma bússola pequena, na cor da sua ascendência, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
+
+O menu na lateral troca de tela sem sair do jogo: **Guia**, **Atlas**, **Mestres do Atlas**, **Pedras-guia** e **Melhorar itens**.
+
+<p align="center">
+  <img src="imagens/mini-atlas.png" alt="O Atlas e os Mestres do Atlas na janela em cima do jogo, com o ponto de agora e os próximos" width="900">
+</p>
+
+No Atlas e nos Mestres, veja o ponto de agora, o que ele faz e os que vêm depois.
+
+<p align="center">
+  <img src="imagens/mini-colar.png" alt="Pedras-guia e Melhorar itens na janela em cima do jogo: a pedra-guia e as tábuas para usar agora, e um anel comparado com o atual" width="900">
+</p>
+
+Copie com Ctrl+C no jogo e cole com um clique, sem abrir o programa:
+
+- **Pedras-guia:** junte as pedras-guia e as tábuas que você tem e diga o que quer farmar. Ele sugere a pedra-guia e as tábuas para usar com ela. Também dá para colar só uma e ver o que é perigoso.
+- **Melhorar itens:** cole uma peça e veja na hora se ela é melhor que a sua, o que você ganha e o que perde.
+
+As sugestões e as notas são estimativas.
 
 Os botões do alto funcionam como os de qualquer janela: **minimizar** volta para o ícone, o **quadrado** abre o programa inteiro e o **X** fecha tudo, até o ícone (o atalho traz de volta). O **teclado** abre a troca de atalhos, e a **seta** deixa só o próximo ponto.
 
@@ -152,7 +171,7 @@ Na **Busca livre**, procure qualquer item do jogo, com todos os filtros do site 
   <img src="imagens/atlas.png" alt="Aba Atlas, com a árvore do jogo e o caminho numerado" width="900">
 </p>
 
-Escolha a prioridade (monstros raros, moedas, Tablets, Essências, baús, chefes e outras) e siga o caminho numerado na árvore. O que você pega no jogo se marca sozinho.
+Escolha a prioridade (monstros raros, moedas, Tábuas, Essências, baús, chefes e outras) e siga o caminho numerado na árvore. O que você pega no jogo se marca sozinho.
 
 ### Mestres do Atlas
 

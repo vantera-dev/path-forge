@@ -56,10 +56,29 @@ It's an estimate, and the app only reads what you copied when you paste it.
 ### On top of the game
 
 <p align="center">
-  <img src="imagens/overlay-en.png" alt="Path Forge overlay with the next point and the queue" width="360">
+  <img src="imagens/overlay-en.png" alt="Path Forge overlay with the side menu, the next point and the queue" width="400">
 </p>
 
 A small compass, in the color of your ascendancy, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
+
+The side menu switches screens without leaving the game: **Guide**, **Atlas**, **Atlas Masters**, **Waystones** and **Upgrade items**.
+
+<p align="center">
+  <img src="imagens/mini-atlas-en.png" alt="Atlas and Atlas Masters in the overlay, with the current point and the next ones" width="900">
+</p>
+
+In Atlas and Atlas Masters, see the current point, what it does and what comes next.
+
+<p align="center">
+  <img src="imagens/mini-colar-en.png" alt="Waystones and Upgrade items in the overlay: the waystone and tablets to use now, and a ring compared with the current one" width="900">
+</p>
+
+Copy with Ctrl+C in game and paste with one click, without opening the app:
+
+- **Waystones:** gather the waystones and tablets you have and say what you want to farm. It suggests a waystone and the tablets to use with it. You can also paste just one and see what is dangerous.
+- **Upgrade items:** paste an item and see right away if it beats yours, what you gain and what you lose.
+
+Suggestions and scores are estimates.
 
 The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
 
