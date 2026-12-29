@@ -42,6 +42,7 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 
 - **Lê o guia para você.** Aceita links do Mobalytics e do Maxroll, arquivos `.build` e códigos do Path of Building.
 - **Coloca tudo em ordem.** Pontos, ascendência, gemas e itens aparecem por etapa, da campanha ao endgame.
+- **Deixa você criar a sua build.** Árvore, gemas, itens, runas, etapas e textos, e ela vira um código para mandar aos amigos.
 - **Acompanha o jogo.** Quando você coloca um ponto no jogo, ele passa sozinho para o próximo.
 - **Avisa o que tirar.** Ao trocar de etapa, mostra primeiro os pontos que saem e depois os que entram.
 - **Sabe em que ponto você está.** Diga o seu nível, ou cole o link do seu personagem no poe.ninja, e a lista mostra só o que falta mudar.
@@ -114,10 +115,18 @@ Tudo o que a história dá para sempre, ato por ato. Marque o que já fez e veja
 ### Pedras-guia
 
 <p align="center">
-  <img src="imagens/pedras-guia.png" alt="Aba Pedras-guia, com o que é perigoso em uma pedra-guia colada do jogo" width="900">
+  <img src="imagens/pedras-guia.png" alt="Aba Pedras-guia: a pedra-guia e as tábuas para usar agora, e as outras da melhor para a pior" width="900">
 </p>
 
-Copie a pedra-guia no jogo com Ctrl+C e clique em **Colar pedra-guia**: a aba mostra o que é perigoso para o seu personagem antes de você abrir o mapa.
+Ligue **Juntar do jogo** e aperte Ctrl+C em cada pedra-guia e em cada tábua. Diga o que quer farmar: a aba mostra a pedra-guia para usar agora, as tábuas que combinam com ela e, se faltar alguma, qual procurar.
+
+<p align="center">
+  <img src="imagens/tabuas.png" alt="Aba Tábuas: quais colocar agora e todas as suas em ordem, da melhor para a pior" width="900">
+</p>
+
+Em **Tábuas**, as suas ficam em ordem, da melhor para a pior, para o que você quer farmar. As que não servem agora dizem para que guardar.
+
+Em **Conferir uma**, cole uma pedra-guia e veja o que é perigoso para o seu personagem antes de abrir o mapa. A ordem e as combinações são sugestões, pelos efeitos escritos em cada uma.
 
 ### Gemas e equipamento
 
@@ -196,6 +205,28 @@ Nos Ajustes há duas opções: o idioma do programa e o idioma do seu jogo. Os n
 </p>
 
 Escolha a classe, a ascendência e o nível. A página de builds do Mobalytics, do Maxroll ou do poe.ninja abre dentro do programa, e um clique em **Seguir esta build** traz o guia.
+
+### Criar build
+
+<p align="center">
+  <img src="imagens/criar.png" alt="Criar build, com as etapas à esquerda, a árvore no meio e a explicação de um ponto" width="900">
+</p>
+
+Monte a sua build do zero ou comece de um guia que você já tem. Clique na árvore como no jogo e divida em etapas com o nome que quiser: Ato 1, Ato 2, Endgame.
+
+<p align="center">
+  <img src="imagens/criar-itens.png" alt="Itens da build: o equipamento no lugar de cada peça, o valor de cada efeito e as runas" width="900">
+</p>
+
+Vista cada item, acerte o valor dos efeitos e ponha as runas. As gemas têm os suportes e a ordem em que entram.
+
+<p align="center">
+  <img src="imagens/criar-guia.png" alt="Como a build fica para quem lê, com o texto do começo, as etapas e a árvore" width="900">
+</p>
+
+Explique o que quiser: o começo, a rotação, por que cada ponto, gema ou item. O texto aceita fotos de gemas e itens no meio da frase, em português e em inglês.
+
+Para mandar a build, clique em **Copiar código**. Quem recebe cola no campo do alto do Path Forge e pode seguir no jogo, ponto por ponto. A build fica guardada no seu PC, e ainda não há cálculo de DPS.
 
 ### Quanto falta para a build final
 

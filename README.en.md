@@ -42,6 +42,7 @@ It's an estimate, and the app only reads what you copied when you paste it.
 
 - **Reads the guide for you.** Works with Mobalytics and Maxroll links, `.build` files and Path of Building codes.
 - **Puts everything in order.** Passives, ascendancy, gems and items are grouped by stage, from campaign to endgame.
+- **Lets you create your own build.** Tree, gems, items, runes, stages and notes, and it turns into a code to send to your friends.
 - **Follows your game.** When you allocate a point in game, it moves on to the next one.
 - **Tells you what to refund.** When a stage changes, it lists the points to remove first, then the ones to add.
 - **Knows where you are.** Enter your level, or paste your poe.ninja character link, and the list shows only what is left to change.
@@ -114,10 +115,18 @@ Every permanent reward from the story, act by act. Check off what you have done 
 ### Waystones
 
 <p align="center">
-  <img src="imagens/pedras-guia-en.png" alt="Waystones tab, showing what is dangerous in a waystone pasted from the game" width="900">
+  <img src="imagens/pedras-guia-en.png" alt="Waystones tab: the waystone and tablets to use now, and the others from best to worst" width="900">
 </p>
 
-Copy the waystone in game with Ctrl+C and click **Paste waystone**: the tab shows what is dangerous for your character before you open the map.
+Turn on **Gather from game** and press Ctrl+C on each waystone and each tablet. Say what you want to farm: the tab shows the waystone to use now, the tablets that go with it and, if one is missing, which one to look for.
+
+<p align="center">
+  <img src="imagens/tabuas-en.png" alt="Tablets tab: which ones to use now and all of yours in order, from best to worst" width="900">
+</p>
+
+Under **Tablets**, yours are sorted from best to worst for what you want to farm. The ones that do not fit now tell you what to save them for.
+
+Under **Check one**, paste a waystone and see what is dangerous for your character before you open the map. The order and the combinations are suggestions, based on the modifiers written on each one.
 
 ### Gems and equipment
 
@@ -196,6 +205,28 @@ The settings have two options: the app language and your game language. Names an
 </p>
 
 Pick a class, ascendancy and level. The Mobalytics, Maxroll or poe.ninja build page opens inside the app, and one click on **Follow this build** brings in the guide.
+
+### Build creator
+
+<p align="center">
+  <img src="imagens/criar-en.png" alt="Build creator, with the stages on the left, the tree in the middle and the note on a point" width="900">
+</p>
+
+Make your build from scratch or start from a guide you already have. Click on the tree as you do in game and split it into stages with any name you like: Act 1, Act 2, Endgame.
+
+<p align="center">
+  <img src="imagens/criar-itens-en.png" alt="Items in the build: the equipment in its slots, the value of each modifier and the runes" width="900">
+</p>
+
+Equip each item, set the value of its modifiers and add the runes. Gems have their supports and the order they come in.
+
+<p align="center">
+  <img src="imagens/criar-guia-en.png" alt="How the build looks to whoever reads it, with the opening text, the stages and the tree" width="900">
+</p>
+
+Explain whatever you want: the opening, the rotation, why each point, gem or item. The text can have pictures of gems and items inside a sentence, in English and in Portuguese.
+
+To send the build, click **Copy code**. Whoever gets it pastes it into the field at the top of Path Forge and can follow it in game, point by point. The build stays on your PC, and there is no DPS calculation yet.
 
 ### How far you are from the final build
 
