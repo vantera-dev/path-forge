@@ -44,6 +44,7 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 - **Coloca tudo em ordem.** Pontos, ascendência, gemas e itens aparecem por etapa, da campanha ao endgame.
 - **Deixa você criar a sua build.** Árvore, gemas, itens, runas, etapas e textos, e ela vira um código para mandar aos amigos.
 - **Acompanha o jogo.** Quando você coloca um ponto no jogo, ele passa sozinho para o próximo.
+- **Guia a campanha.** Diz para onde ir agora, com um mapa de cada ato e o que falta pegar em cada lugar.
 - **Avisa o que tirar.** Ao trocar de etapa, mostra primeiro os pontos que saem e depois os que entram.
 - **Sabe em que ponto você está.** Diga o seu nível, ou cole o link do seu personagem no poe.ninja, e a lista mostra só o que falta mudar.
 - **Usa as cores do jogo.** Normal é dourado, set 1 é vermelho, set 2 é verde, set 3 é azul e ascendência é roxa.
@@ -62,7 +63,13 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 
 Uma bússola pequena, na cor da sua ascendência, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
 
-O menu na lateral troca de tela sem sair do jogo: **Guia**, **Atlas**, **Mestres do Atlas**, **Pedras-guia** e **Melhorar itens**.
+O menu na lateral troca de tela sem sair do jogo: **Guia**, **Campanha**, **Atlas**, **Mestres do Atlas**, **Pedras-guia** e **Melhorar itens**.
+
+<p align="center">
+  <img src="imagens/mini-campanha.png" alt="A Campanha na janela em cima do jogo: para onde ir agora, o item que está na bolsa e o mapa do ato 4" width="900">
+</p>
+
+Na Campanha, veja para onde ir agora, para quem levar o item que está na bolsa e o mapa do ato.
 
 <p align="center">
   <img src="imagens/mini-atlas.png" alt="O Atlas e os Mestres do Atlas na janela em cima do jogo, com o ponto de agora e os próximos" width="900">
@@ -81,7 +88,9 @@ Copie com Ctrl+C no jogo e cole com um clique, sem abrir o programa:
 
 As sugestões e as notas são estimativas.
 
-Os botões do alto funcionam como os de qualquer janela: **minimizar** volta para o ícone, o **quadrado** abre o programa inteiro e o **X** fecha tudo, até o ícone (o atalho traz de volta). O **teclado** abre a troca de atalhos, e a **seta** deixa só o próximo ponto.
+Os botões do alto funcionam como os de qualquer janela: **minimizar** volta para o ícone, o **quadrado** abre o programa inteiro, na mesma aba, e o **X** fecha tudo, até o ícone (o atalho traz de volta). O **teclado** abre a troca de atalhos, e a **seta** deixa só o próximo ponto.
+
+**Ctrl+Alt+G** abre e fecha a janela direto, sem clicar no ícone. Nos Ajustes, dá para tirar o ícone da tela: aí só a janela aberta aparece.
 
 ### Ferreiro
 
@@ -107,10 +116,18 @@ Cole o link do seu personagem no poe.ninja e veja a árvore, as gemas e as peça
 ### Campanha
 
 <p align="center">
-  <img src="imagens/campanha.png" alt="Aba Campanha, com as missões de cada ato e o que cada uma dá" width="900">
+  <img src="imagens/campanha.png" alt="Aba Campanha: para onde ir agora, por onde se entra, o que fazer lá e o item que está na bolsa" width="900">
 </p>
 
-Tudo o que a história dá para sempre, ato por ato. Marque o que já fez e veja o que ficou para trás.
+**Para onde ir** mostra o próximo lugar da história, por onde se entra, o que fazer lá e o que você ganha. O programa segue sozinho quando você entra em uma área nova. O que foi feito dentro dela, é você quem marca.
+
+<p align="center">
+  <img src="imagens/campanha-mapa.png" alt="Mapa do ato 4, com cada lugar, o caminho entre eles e o que falta pegar em cada um" width="900">
+</p>
+
+O mapa de cada ato tem os lugares e o que falta pegar em cada um, como os pontos de set. Clique em um lugar para ver o que fazer lá. **Na sua bolsa** lembra a quem levar cada item de missão, e **Ficou para trás** junta os bônus que você pulou.
+
+Em **Bônus** está tudo o que a história dá para sempre, ato por ato.
 
 ### Pedras-guia
 
@@ -268,6 +285,7 @@ Dá para trocar cada um nos Ajustes.
 
 | Atalho | O que faz |
 |---|---|
+| `Ctrl` + `Alt` + `G` | Abre ou fecha a janela em cima do jogo |
 | `Ctrl` + `Alt` + `T` | Mostra ou esconde o Path Forge em cima do jogo |
 | `Ctrl` + `Alt` + `J` | Marca o ponto atual como feito |
 | `Ctrl` + `Alt` + `K` | Desfaz a última marcação |

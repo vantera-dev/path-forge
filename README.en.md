@@ -42,6 +42,7 @@ It's an estimate, and the app only reads what you copied when you paste it.
 
 - **Reads the guide for you.** Works with Mobalytics and Maxroll links, `.build` files and Path of Building codes.
 - **Puts everything in order.** Passives, ascendancy, gems and items are grouped by stage, from campaign to endgame.
+- **Guides the campaign.** Tells you where to go now, with a map of each act and what is left to get in each place.
 - **Lets you create your own build.** Tree, gems, items, runes, stages and notes, and it turns into a code to send to your friends.
 - **Follows your game.** When you allocate a point in game, it moves on to the next one.
 - **Tells you what to refund.** When a stage changes, it lists the points to remove first, then the ones to add.
@@ -62,7 +63,13 @@ It's an estimate, and the app only reads what you copied when you paste it.
 
 A small compass, in the color of your ascendancy, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
-The side menu switches screens without leaving the game: **Guide**, **Atlas**, **Atlas Masters**, **Waystones** and **Upgrade items**.
+The side menu switches screens without leaving the game: **Guide**, **Campaign**, **Atlas**, **Atlas Masters**, **Waystones** and **Upgrade items**.
+
+<p align="center">
+  <img src="imagens/mini-campanha-en.png" alt="Campaign in the overlay: where to go now, the item in your bag and the act 4 map" width="900">
+</p>
+
+In Campaign, see where to go now, who gets the item in your bag and the act map.
 
 <p align="center">
   <img src="imagens/mini-atlas-en.png" alt="Atlas and Atlas Masters in the overlay, with the current point and the next ones" width="900">
@@ -81,7 +88,9 @@ Copy with Ctrl+C in game and paste with one click, without opening the app:
 
 Suggestions and scores are estimates.
 
-The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
+The buttons at the top work like in any window: **minimize** goes back to the icon, the **square** opens the full app, on the same tab, and the **X** closes everything, even the icon (the shortcut brings it back). The **keyboard** opens the shortcut settings, and the **arrow** keeps only the next point.
+
+**Ctrl+Alt+G** opens and closes the window directly, without clicking the icon. In Settings, you can take the icon off the screen: then only the open window appears.
 
 ### Blacksmith
 
@@ -107,10 +116,18 @@ Paste the link to your character on poe.ninja and see its tree, gems and items i
 ### Campaign
 
 <p align="center">
-  <img src="imagens/campanha-en.png" alt="Campaign tab, with the quests of each act and what each one gives" width="900">
+  <img src="imagens/campanha-en.png" alt="Campaign tab: where to go now, where the entrance is, what to do there and the item in your bag" width="900">
 </p>
 
-Every permanent reward from the story, act by act. Check off what you have done and see what you missed.
+**Where to go** shows the next place in the story, where the entrance is, what to do there and what you get. The app moves on by itself when you enter a new area. What you did inside it, you check yourself.
+
+<p align="center">
+  <img src="imagens/campanha-mapa-en.png" alt="Act 4 map, with each place, the way between them and what is left to get in each one" width="900">
+</p>
+
+The map of each act has the places and what is left to get in each one, like the set points. Click a place to see what to do there. **In your bag** reminds you who gets each quest item, and **Left behind** gathers the bonuses you skipped.
+
+In **Bonuses** you find everything the story gives you for good, act by act.
 
 ### Waystones
 
@@ -268,6 +285,7 @@ You can change each one in the settings.
 
 | Shortcut | What it does |
 |---|---|
+| `Ctrl` + `Alt` + `G` | Opens or closes the window over the game |
 | `Ctrl` + `Alt` + `T` | Shows or hides the overlay |
 | `Ctrl` + `Alt` + `J` | Marks the current point as done |
 | `Ctrl` + `Alt` + `K` | Undoes the last mark |
