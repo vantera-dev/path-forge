@@ -111,7 +111,7 @@ The Blacksmith sits in the corner of the screen, in every part of the app. Type 
   <img src="imagens/personagem-en.png" alt="Character tab, with resistances, defences, attributes, tree, skills and the guide it follows" width="900">
 </p>
 
-Paste the link to your character on poe.ninja and see its tree, gems and items in one place, with or without a guide. You can keep several characters: each one keeps its own points and its own guide.
+Paste the link to your character on poe.ninja and see its tree, gems and items in one place, with or without a guide. You can keep several characters: each one keeps its own points and its own guide. If you like, log in to poe.ninja once from the app: **Update character** will then update the site and the app together.
 
 ### Campaign
 
@@ -298,7 +298,7 @@ You can change each one in the settings.
 
 **Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask), the official game news on Steam (in the Home tab), the currency exchange rates GGG publishes for apps (in Upgrade items) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
 
-**What it doesn't do:** it doesn't read the screen or the game's memory, press keys, click for you, or ask for a password.
+**What it doesn't do:** it doesn't read the screen or the game's memory, press keys or click for you. It doesn't read or store your password either: logging in to poe.ninja, to update your character with one click, is optional and happens on the official game page.
 
 Grinding Gear Games doesn't approve third-party programs. Using Path Forge is your decision.
 

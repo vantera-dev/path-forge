@@ -111,7 +111,7 @@ O Ferreiro fica no canto da tela, em qualquer parte do programa. Escreva ou fale
   <img src="imagens/personagem.png" alt="Aba Personagem, com resistências, defesa, atributos, árvore, habilidades e o guia que ele segue" width="900">
 </p>
 
-Cole o link do seu personagem no poe.ninja e veja a árvore, as gemas e as peças dele num lugar só, com guia ou sem guia. Dá para guardar vários personagens: cada um fica com os próprios pontos e o guia dele.
+Cole o link do seu personagem no poe.ninja e veja a árvore, as gemas e as peças dele num lugar só, com guia ou sem guia. Dá para guardar vários personagens: cada um fica com os próprios pontos e o guia dele. Se quiser, entre no poe.ninja uma vez pelo programa: **Atualizar personagem** passa a atualizar o site e o programa juntos.
 
 ### Campanha
 
@@ -298,7 +298,7 @@ Dá para trocar cada um nos Ajustes.
 
 **Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede), as notícias oficiais do jogo na Steam (na aba Início), o câmbio de moedas que a GGG publica para aplicativos (em Melhorar itens) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
 
-**O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas, não clica por você e não pede senha.
+**O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas e não clica por você. Também não lê nem guarda senha: entrar no poe.ninja, para atualizar o personagem com um clique, é opcional e acontece na página oficial do jogo.
 
 A Grinding Gear Games não aprova programas de terceiros. Usar o Path Forge é uma decisão sua.
 
