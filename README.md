@@ -81,9 +81,9 @@ No Atlas e nos Mestres, veja o ponto de agora, o que ele faz e os que vêm depoi
   <img src="imagens/mini-colar.png" alt="Pedras-guia e Melhorar itens na janela em cima do jogo: a pedra-guia e as tábuas para usar agora, e um anel comparado com o atual" width="900">
 </p>
 
-Copie com Ctrl+C no jogo e cole com um clique, sem abrir o programa:
+Copie com Ctrl+C no jogo, sem abrir o programa:
 
-- **Pedras-guia:** junte as pedras-guia e as tábuas que você tem e diga o que quer farmar. Ele sugere a pedra-guia e as tábuas para usar com ela. Também dá para colar só uma e ver o que é perigoso.
+- **Pedras-guia:** com esta tela aberta, cada Ctrl+C mostra na hora se aquela pedra-guia ou tábua serve para o que você quer farmar, o que tem de perigoso e a melhor combinação entre as que você copiou. Pode até fechar a janela: um aviso pequeno, ao lado da bolinha, responde sem tampar o baú. **Achar no baú** copia o nome para a busca do jogo.
 - **Melhorar itens:** cole uma peça e veja na hora se ela é melhor que a sua, o que você ganha e o que perde.
 
 As sugestões e as notas são estimativas.
@@ -135,7 +135,7 @@ Em **Bônus** está tudo o que a história dá para sempre, ato por ato.
   <img src="imagens/pedras-guia.png" alt="Aba Pedras-guia: a pedra-guia e as tábuas para usar agora, e as outras da melhor para a pior" width="900">
 </p>
 
-Ligue **Juntar do jogo** e aperte Ctrl+C em cada pedra-guia e em cada tábua. Diga o que quer farmar: a aba mostra a pedra-guia para usar agora, as tábuas que combinam com ela e, se faltar alguma, qual procurar.
+Diga o que quer farmar (moedas, itens únicos, abismos, experiência e outros) e, com a aba aberta, aperte Ctrl+C em cada pedra-guia e em cada tábua. Na hora aparece se ela serve. A aba mostra também a pedra-guia para usar agora, as tábuas que combinam com ela e, se faltar alguma, qual procurar.
 
 <p align="center">
   <img src="imagens/tabuas.png" alt="Aba Tábuas: quais colocar agora e todas as suas em ordem, da melhor para a pior" width="900">
@@ -143,7 +143,7 @@ Ligue **Juntar do jogo** e aperte Ctrl+C em cada pedra-guia e em cada tábua. Di
 
 Em **Tábuas**, as suas ficam em ordem, da melhor para a pior, para o que você quer farmar. As que não servem agora dizem para que guardar.
 
-Em **Conferir uma**, cole uma pedra-guia e veja o que é perigoso para o seu personagem antes de abrir o mapa. A ordem e as combinações são sugestões, pelos efeitos escritos em cada uma.
+Em **Conferir uma**, copie uma pedra-guia e veja o que é perigoso para o seu personagem antes de abrir o mapa. A ordem e as combinações são sugestões, pelos efeitos escritos em cada uma.
 
 ### Gemas e equipamento
 

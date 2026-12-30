@@ -81,9 +81,9 @@ In Atlas and Atlas Masters, see the current point, what it does and what comes n
   <img src="imagens/mini-colar-en.png" alt="Waystones and Upgrade items in the overlay: the waystone and tablets to use now, and a ring compared with the current one" width="900">
 </p>
 
-Copy with Ctrl+C in game and paste with one click, without opening the app:
+Copy with Ctrl+C in game, without opening the app:
 
-- **Waystones:** gather the waystones and tablets you have and say what you want to farm. It suggests a waystone and the tablets to use with it. You can also paste just one and see what is dangerous.
+- **Waystones:** with this screen open, each Ctrl+C shows right away if that waystone or tablet fits what you want to farm, what is dangerous in it, and the best combination among the ones you copied. You can even close the window: a small note next to the bubble answers without covering your stash. **Find in stash** copies the name for the in-game search.
 - **Upgrade items:** paste an item and see right away if it beats yours, what you gain and what you lose.
 
 Suggestions and scores are estimates.
@@ -135,7 +135,7 @@ In **Bonuses** you find everything the story gives you for good, act by act.
   <img src="imagens/pedras-guia-en.png" alt="Waystones tab: the waystone and tablets to use now, and the others from best to worst" width="900">
 </p>
 
-Turn on **Gather from game** and press Ctrl+C on each waystone and each tablet. Say what you want to farm: the tab shows the waystone to use now, the tablets that go with it and, if one is missing, which one to look for.
+Say what you want to farm (currency, unique items, abysses, experience and more) and, with the tab open, press Ctrl+C on each waystone and each tablet. It shows right away if it fits. The tab also shows the waystone to use now, the tablets that go with it and, if one is missing, which one to look for.
 
 <p align="center">
   <img src="imagens/tabuas-en.png" alt="Tablets tab: which ones to use now and all of yours in order, from best to worst" width="900">
@@ -143,7 +143,7 @@ Turn on **Gather from game** and press Ctrl+C on each waystone and each tablet. 
 
 Under **Tablets**, yours are sorted from best to worst for what you want to farm. The ones that do not fit now tell you what to save them for.
 
-Under **Check one**, paste a waystone and see what is dangerous for your character before you open the map. The order and the combinations are suggestions, based on the modifiers written on each one.
+Under **Check one**, copy a waystone and see what is dangerous for your character before you open the map. The order and the combinations are suggestions, based on the modifiers written on each one.
 
 ### Gems and equipment
 
