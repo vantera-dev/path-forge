@@ -330,7 +330,7 @@ On GitHub, you need a free account to post. Everything you post there is public:
 
 ## Credits
 
-Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Atlas tree and Portuguese texts: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Atlas art: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). Game art and texts belong to Grinding Gear Games. Inter and Cinzel typefaces (SIL OFL 1.1). Built with Electron, electron-updater and qrcode-generator (MIT). The idea of an overlay that follows `Client.txt` came from [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato) by Buzi.
+Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Atlas tree and Portuguese texts: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Atlas art: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). Game art and texts belong to Grinding Gear Games. Inter and Cinzel typefaces (SIL OFL 1.1). Built with Electron, electron-updater and qrcode-generator (MIT).
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 

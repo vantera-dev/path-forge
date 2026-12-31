@@ -330,7 +330,7 @@ No GitHub, precisa de uma conta grátis para escrever. Tudo o que você publica 
 
 ## Créditos
 
-Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Árvore do Atlas e textos em português: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Arte do Atlas: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). A arte e os textos do jogo são da Grinding Gear Games. Fontes Inter e Cinzel (SIL OFL 1.1). Feito com Electron, electron-updater e qrcode-generator (MIT). A ideia do quadro que acompanha o `Client.txt` veio do [Olho de Gato](https://github.com/lbfpalmieri/olho-de-gato), do Buzi.
+Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Árvore do Atlas e textos em português: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Arte do Atlas: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). A arte e os textos do jogo são da Grinding Gear Games. Fontes Inter e Cinzel (SIL OFL 1.1). Feito com Electron, electron-updater e qrcode-generator (MIT).
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 
