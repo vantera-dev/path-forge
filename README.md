@@ -51,6 +51,8 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 - **Aproveita o ponto que sobra.** Quando o guia ainda não tem onde usar, ele sugere um lugar e avisa a hora de tirar.
 - **Funciona em português (BR) e em inglês.** O programa inteiro e os nomes do jogo, nas duas línguas.
 - **Ajuda a melhorar os itens.** Mostra o que falta no seu personagem e abre a busca pronta no site oficial de trocas. Achou uma peça? Ele compara com a sua.
+- **Diz quanto vale.** Ctrl+C em um item mostra o preço em cima do jogo, e um atalho põe o preço ao lado de cada recompensa da Expedição.
+- **Monta o seu filtro de itens.** Diga o que quer farmar, e o que vale mais chama mais atenção no chão.
 - **Tem guia do Atlas.** A árvore do jogo, com o caminho numerado para o que você quer farmar.
 - **Tem guia dos Mestres do Atlas.** Quais opções pegar com a Hilda, o Jado e o Doryani, com os símbolos do jogo.
 - **Acende os pontos no Build Planner.** Os próximos pontos também aparecem dentro da árvore do jogo.
@@ -61,9 +63,9 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
   <img src="imagens/overlay.png" alt="Quadro do Path Forge que fica em cima do jogo, com o menu na lateral, o próximo ponto e a fila" width="400">
 </p>
 
-Uma bússola pequena, na cor da sua ascendência, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
+Uma bolinha pequena, com um aro de aço, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
 
-O menu na lateral troca de tela sem sair do jogo: **Guia**, **Campanha**, **Atlas**, **Mestres do Atlas**, **Pedras-guia** e **Melhorar itens**.
+O menu na lateral troca de tela sem sair do jogo: **Guia**, **Campanha**, **Atlas**, **Mestres do Atlas**, **Pedras-guia**, **Preço** e **Melhorar itens**.
 
 <p align="center">
   <img src="imagens/mini-campanha.png" alt="A Campanha na janela em cima do jogo: para onde ir agora, o item que está na bolsa e o mapa do ato 4" width="900">
@@ -144,6 +146,33 @@ Diga o que quer farmar (moedas, itens únicos, abismos, experiência e outros) e
 Em **Tábuas**, as suas ficam em ordem, da melhor para a pior, para o que você quer farmar. As que não servem agora dizem para que guardar.
 
 Em **Conferir uma**, copie uma pedra-guia e veja o que é perigoso para o seu personagem antes de abrir o mapa. A ordem e as combinações são sugestões, pelos efeitos escritos em cada uma.
+
+### Preço
+
+<p align="center">
+  <img src="imagens/preco.png" alt="O preço em cima do jogo: o aviso de um anel copiado, com três ofertas, as recompensas da Expedição com o preço ao lado e a lista de valores" width="900">
+</p>
+
+Passe o mouse em um item do jogo e aperte **Ctrl+C**. O aviso ao lado da bolinha diz quanto ele vale, sem abrir nada:
+
+- **Orbes, runas, essências e outros itens da troca de moedas** têm o valor na hora, em Exalted, Divine ou Chaos.
+- **Peça de valor:** quando a peça é forte, o programa avisa e a compara só com as que são iguais ou melhores no que mais pesa no preço. Achou errado? Mude em **−** e **+**, ou abra **Filtros**.
+- **Expedição:** com a janela dela aberta, aperte **Ctrl+Alt+V**. Cada recompensa ganha o preço ao lado, e a que mais vale fica em dourado.
+- **Valores:** a lista do que se troca no jogo, do mais caro ao mais barato.
+
+As ofertas aparecem na própria página do site oficial de trocas. Para ver essa página em cima do jogo, entre uma vez na sua conta, se quiser. Sem entrar, um clique abre a busca pronta no seu navegador. O preço é uma estimativa: olhe as ofertas mais parecidas antes de vender.
+
+### Filtro de itens
+
+<p align="center">
+  <img src="imagens/filtro.png" alt="Aba Filtro de itens: onde você está, o que quer farmar, quanto esconder, e um exemplo de como fica no chão do jogo" width="900">
+</p>
+
+Diga se está começando, no meio ou no fim do jogo, e o que quer farmar. O que você escolheu fica maior no chão, com som e feixe de luz. O destaque das moedas segue o valor de agora, e uma pilha de orbes baratas também aparece quando, junta, vale bastante.
+
+Quer a tela mais limpa? **Quanto esconder** vai de **Pouco** até **Só o que vale**, e o exemplo ao lado mostra o que aparece e o que some.
+
+Para usar, clique em **Criar o filtro**. Depois, no jogo, abra **Opções › Jogo › Filtro de Itens** e escolha **Path Forge**. O filtro que você já usa não é apagado.
 
 ### Gemas e equipamento
 
@@ -289,6 +318,8 @@ Dá para trocar cada um nos Ajustes.
 | `Ctrl` + `Alt` + `T` | Mostra ou esconde o Path Forge em cima do jogo |
 | `Ctrl` + `Alt` + `J` | Marca o ponto atual como feito |
 | `Ctrl` + `Alt` + `K` | Desfaz a última marcação |
+| `Ctrl` + `Alt` + `V` | Mostra os preços da Expedição ou a lista de valores |
+| `Ctrl` + `Alt` + `F` | Abre os filtros do item copiado |
 
 ## O que ele acessa
 

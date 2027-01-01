@@ -51,6 +51,8 @@ It's an estimate, and the app only reads what you copied when you paste it.
 - **Puts spare points to use.** When the guide has nowhere to use a point yet, it suggests a spot and tells you when to refund it.
 - **Works in English and Brazilian Portuguese.** The whole app and the in-game names, in both languages.
 - **Helps you upgrade your items.** Shows what your character is missing and opens a ready-made search on the official trade site. Found an item? It compares it with yours.
+- **Tells you what it is worth.** Ctrl+C on an item shows its price over the game, and a shortcut puts the price next to each Expedition reward.
+- **Builds your item filter.** Say what you want to farm, and what is worth more stands out more on the ground.
 - **Includes an Atlas guide.** The in-game tree, with a numbered path to what you want to farm.
 - **Includes an Atlas Masters guide.** Which options to take with Hilda, Jado and Doryani, with the in-game symbols.
 - **Highlights points in the Build Planner.** The next points also show up inside the in-game tree.
@@ -61,9 +63,9 @@ It's an estimate, and the app only reads what you copied when you paste it.
   <img src="imagens/overlay-en.png" alt="Path Forge overlay with the side menu, the next point and the queue" width="400">
 </p>
 
-A small compass, in the color of your ascendancy, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
+A small bubble, with a steel ring, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
-The side menu switches screens without leaving the game: **Guide**, **Campaign**, **Atlas**, **Atlas Masters**, **Waystones** and **Upgrade items**.
+The side menu switches screens without leaving the game: **Guide**, **Campaign**, **Atlas**, **Atlas Masters**, **Waystones**, **Price** and **Upgrade items**.
 
 <p align="center">
   <img src="imagens/mini-campanha-en.png" alt="Campaign in the overlay: where to go now, the item in your bag and the act 4 map" width="900">
@@ -144,6 +146,33 @@ Say what you want to farm (currency, unique items, abysses, experience and more)
 Under **Tablets**, yours are sorted from best to worst for what you want to farm. The ones that do not fit now tell you what to save them for.
 
 Under **Check one**, copy a waystone and see what is dangerous for your character before you open the map. The order and the combinations are suggestions, based on the modifiers written on each one.
+
+### Price
+
+<p align="center">
+  <img src="imagens/preco-en.png" alt="Prices over the game: the note for a copied ring, with three offers, Expedition rewards with the price next to them, and the list of values" width="900">
+</p>
+
+Hover an item in game and press **Ctrl+C**. The note next to the bubble tells you what it is worth, without opening anything:
+
+- **Orbs, runes, essences and other currency exchange items** show their value right away, in Exalted, Divine or Chaos.
+- **Valuable item:** when an item is strong, the app tells you and compares it only with ones that are equal or better in what matters most for the price. Does it look wrong? Change it with **−** and **+**, or open **Filters**.
+- **Expedition:** with its window open, press **Ctrl+Alt+V**. Every reward gets its price next to it, and the most valuable one turns gold.
+- **Values:** the list of what is traded in game, from most to least expensive.
+
+Offers show up on the official trade site's own page. To see that page over the game, sign in to your account once, if you like. Without signing in, one click opens the ready-made search in your browser. Prices are estimates: look at the closest offers before you sell.
+
+### Item filter
+
+<p align="center">
+  <img src="imagens/filtro-en.png" alt="Item filter tab: where you are, what you want to farm, how much to hide, and an example of how it looks on the ground" width="900">
+</p>
+
+Say if you are starting out, in the mid game or in the endgame, and what you want to farm. What you pick gets bigger on the ground, with sound and a light beam. Currency is highlighted by its current value, and a stack of cheap orbs shows up too when, together, it is worth a lot.
+
+Want a cleaner screen? **How much to hide** goes from **A little** to **Only what is worth it**, and the example beside it shows what stays and what is hidden.
+
+To use it, click **Create the filter**. Then, in game, open **Options › Game › Item Filter** and choose **Path Forge**. The filter you already use is not deleted.
 
 ### Gems and equipment
 
@@ -289,6 +318,8 @@ You can change each one in the settings.
 | `Ctrl` + `Alt` + `T` | Shows or hides the overlay |
 | `Ctrl` + `Alt` + `J` | Marks the current point as done |
 | `Ctrl` + `Alt` + `K` | Undoes the last mark |
+| `Ctrl` + `Alt` + `V` | Shows Expedition prices or the list of values |
+| `Ctrl` + `Alt` + `F` | Opens the filters for the copied item |
 
 ## What it accesses
 
