@@ -180,6 +180,12 @@ Placa cheia é item de valor. Cada tábua tem a cor do que ela traz, como rosa p
 
 Quer a tela mais limpa? **Quanto esconder** vai de **Pouco** até **Só o que vale**, e o exemplo ao lado mostra o que aparece e o que some.
 
+<p align="center">
+  <img src="imagens/filtro-cor.png" alt="Filtro de itens com o Orbe do Caos escolhido: a cor, a transparência e o som dele, e o nome já em roxo no exemplo" width="900">
+</p>
+
+Não gostou de uma cor? Clique no item em **Como fica no chão**, ou procure pelo nome, e escolha a cor, a transparência e o som só dele. O que você não mudar continua como estava.
+
 Para usar, clique em **Criar o filtro**. Depois, no jogo, abra **Opções › Jogo › Filtro de Itens** e escolha **Path Forge**. O filtro que você já usa não é apagado.
 
 ### Gemas e equipamento

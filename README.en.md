@@ -180,6 +180,12 @@ A solid label means a valuable item. Each tablet has the color of what it brings
 
 Want a cleaner screen? **How much to hide** goes from **A little** to **Only what is worth it**, and the example beside it shows what stays and what is hidden.
 
+<p align="center">
+  <img src="imagens/filtro-cor-en.png" alt="Item filter with the Chaos Orb selected: its color, transparency and sound, and its label already purple in the example" width="900">
+</p>
+
+Don't like a color? Click the item in **How it looks on the ground**, or search for it by name, and choose its color, transparency and sound. Anything you don't change stays as it was.
+
 To use it, click **Create the filter**. Then, in game, open **Options › Game › Item Filter** and choose **Path Forge**. The filter you already use is not deleted.
 
 ### Gems and equipment
