@@ -292,13 +292,16 @@ Dá para trocar cada um nos Ajustes.
 
 ## O que ele acessa
 
-**No jogo, só duas coisas:**
+**No jogo:**
 - o `Client.txt`, registro que o próprio jogo grava;
-- a pasta `BuildPlanner`, feita para guias de fora.
+- a pasta `BuildPlanner`, feita para guias de fora;
+- o filtro de itens `Path Forge.filter`, só quando você clica em **Criar o filtro**. Os seus outros filtros ficam como estão;
+- o texto do item que você copia com Ctrl+C;
+- uma imagem da tela, só quando você pede os preços da Expedição. Ela é lida no seu PC, e não é gravada nem enviada.
 
-**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede), as notícias oficiais do jogo na Steam (na aba Início), o câmbio de moedas que a GGG publica para aplicativos (em Melhorar itens) e o GitHub, para procurar versão nova. A busca de itens abre o site oficial de trocas no seu navegador: o programa não lê nada de lá.
+**Na internet:** a página do guia que você colar, o Mobalytics, o Maxroll ou o poe.ninja na aba Builds, a página pública do seu personagem no poe.ninja ou no Mobalytics (só quando você pede), as notícias oficiais do jogo na Steam (na aba Início), o câmbio de moedas que a GGG publica para aplicativos (em Preço, no Filtro de itens e em Melhorar itens) e o GitHub, para procurar versão nova. A busca de itens usa o site oficial de trocas, no seu navegador ou na própria página dele em cima do jogo: o programa não lê os preços nem os vendedores de lá.
 
-**O que ele não faz:** não lê a tela nem a memória do jogo, não aperta teclas e não clica por você. Também não lê nem guarda senha: entrar no poe.ninja, para atualizar o personagem com um clique, é opcional e acontece na página oficial do jogo.
+**O que ele não faz:** não lê a memória do jogo, não aperta teclas e não clica por você. Também não lê nem guarda senha: entrar na conta, para atualizar o personagem com um clique ou ver as ofertas em cima do jogo, é opcional e acontece na página oficial.
 
 A Grinding Gear Games não aprova programas de terceiros. Usar o Path Forge é uma decisão sua.
 
@@ -330,7 +333,7 @@ No GitHub, precisa de uma conta grátis para escrever. Tudo o que você publica 
 
 ## Créditos
 
-Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Árvore do Atlas e textos em português: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Arte do Atlas: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). A arte e os textos do jogo são da Grinding Gear Games. Fontes Inter e Cinzel (SIL OFL 1.1). Feito com Electron, electron-updater e qrcode-generator (MIT).
+Árvore, ícones e retratos das classes: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export), da Grinding Gear Games. Dados de gemas: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Árvore do Atlas e textos em português: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Arte do Atlas: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). A arte e os textos do jogo são da Grinding Gear Games. Fontes Inter e Cinzel (SIL OFL 1.1). Feito com Electron, electron-updater, qrcode-generator e Koffi (MIT).
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 

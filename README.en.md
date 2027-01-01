@@ -292,13 +292,16 @@ You can change each one in the settings.
 
 ## What it accesses
 
-**In the game, only two things:**
+**In the game:**
 - `Client.txt`, the log the game itself writes;
-- the `BuildPlanner` folder, made for third-party guides.
+- the `BuildPlanner` folder, made for third-party guides;
+- the `Path Forge.filter` item filter, only when you click **Create the filter**. Your other filters stay as they are;
+- the text of the item you copy with Ctrl+C;
+- a picture of the screen, only when you ask for Expedition prices. It is read on your PC, and is never saved or sent.
 
-**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask), the official game news on Steam (in the Home tab), the currency exchange rates GGG publishes for apps (in Upgrade items) and GitHub to check for new versions. The item search opens the official trade site in your browser: the app reads nothing from it.
+**Online:** the guide page you paste, Mobalytics, Maxroll or poe.ninja in the Builds tab, your public character page on poe.ninja or Mobalytics (only when you ask), the official game news on Steam (in the Home tab), the currency exchange rates GGG publishes for apps (in Price, Item filter and Upgrade items) and GitHub to check for new versions. The item search uses the official trade site, in your browser or on its own page over the game: the app doesn't read its prices or sellers.
 
-**What it doesn't do:** it doesn't read the screen or the game's memory, press keys or click for you. It doesn't read or store your password either: logging in to poe.ninja, to update your character with one click, is optional and happens on the official game page.
+**What it doesn't do:** it doesn't read the game's memory, press keys or click for you. It doesn't read or store your password either: signing in, to update your character with one click or see offers over the game, is optional and happens on the official page.
 
 Grinding Gear Games doesn't approve third-party programs. Using Path Forge is your decision.
 
@@ -330,7 +333,7 @@ On GitHub, you need a free account to post. Everything you post there is public:
 
 ## Credits
 
-Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Atlas tree and Portuguese texts: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Atlas art: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). Game art and texts belong to Grinding Gear Games. Inter and Cinzel typefaces (SIL OFL 1.1). Built with Electron, electron-updater and qrcode-generator (MIT).
+Tree, icons and class portraits: [poe2-skilltree-export](https://github.com/grindinggear/poe2-skilltree-export) by Grinding Gear Games. Gem data: [Path of Building PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) (MIT). Atlas tree and Portuguese texts: [repoe-fork/poe2](https://github.com/repoe-fork/poe2) (MIT). Atlas art: [poe2-build-converter](https://github.com/PraedythXIV/poe2-build-converter) (MIT). Game art and texts belong to Grinding Gear Games. Inter and Cinzel typefaces (SIL OFL 1.1). Built with Electron, electron-updater, qrcode-generator and Koffi (MIT).
 
 <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
 
