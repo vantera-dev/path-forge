@@ -65,6 +65,12 @@ It's an estimate, and the app only reads what you copied when you paste it.
 
 A small bubble, with a steel ring, stays over the game. Click it to see the current point, where it sits on the tree and what comes next. Drag it to move it.
 
+Pick yours in **Settings**: there are twelve designs, and one of them shows how many points are left in your guide's stage.
+
+<p align="center">
+  <img src="imagens/bolinhas.png" alt="The twelve icon designs: Ring, Compass, Crucible, Forge, Mask, Astrolabe, Rune, Lantern, Points, Jewel, Eclipse and Portal" width="900">
+</p>
+
 The side menu switches screens without leaving the game: **Guide**, **Campaign**, **Atlas**, **Atlas Masters**, **Waystones**, **Price** and **Upgrade items**.
 
 <p align="center">
@@ -169,6 +175,8 @@ Offers show up on the official trade site's own page. To see that page over the 
 </p>
 
 Say if you are starting out, in the mid game or in the endgame, and what you want to farm. What you pick gets bigger on the ground, with sound and a light beam. Currency is highlighted by its current value, and a stack of cheap orbs shows up too when, together, it is worth a lot.
+
+A solid label means a valuable item. Each tablet has the color of what it brings, such as pink for Ritual and blue for Expedition, and rare ones get a stronger shade. The Djinn Barya and the Inscribed Ultimatum have colors of their own.
 
 Want a cleaner screen? **How much to hide** goes from **A little** to **Only what is worth it**, and the example beside it shows what stays and what is hidden.
 

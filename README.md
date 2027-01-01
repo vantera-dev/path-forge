@@ -65,6 +65,12 @@ Copie a peça no jogo ou no site de trocas e cole na aba **Comparar com a minha*
 
 Uma bolinha pequena, com um aro de aço, fica sobre o jogo. Clique nela para ver o ponto de agora, onde ele fica na árvore e os próximos da fila. Arraste para mudar de lugar.
 
+Nos **Ajustes**, escolha a sua: são doze desenhos, e um deles mostra quantos pontos faltam na etapa do seu guia.
+
+<p align="center">
+  <img src="imagens/bolinhas.png" alt="Os doze desenhos da bolinha: Aro, Bússola, Cadinho, Forja, Máscara, Astrolábio, Runa, Lanterna, Pontos, Joia, Eclipse e Portal" width="900">
+</p>
+
 O menu na lateral troca de tela sem sair do jogo: **Guia**, **Campanha**, **Atlas**, **Mestres do Atlas**, **Pedras-guia**, **Preço** e **Melhorar itens**.
 
 <p align="center">
@@ -169,6 +175,8 @@ As ofertas aparecem na própria página do site oficial de trocas. Para ver essa
 </p>
 
 Diga se está começando, no meio ou no fim do jogo, e o que quer farmar. O que você escolheu fica maior no chão, com som e feixe de luz. O destaque das moedas segue o valor de agora, e uma pilha de orbes baratas também aparece quando, junta, vale bastante.
+
+Placa cheia é item de valor. Cada tábua tem a cor do que ela traz, como rosa para Ritual e azul para Expedição, e a rara vem em um tom mais forte. A Barya de Djinn e o Ultimato Inscrito têm cores só deles.
 
 Quer a tela mais limpa? **Quanto esconder** vai de **Pouco** até **Só o que vale**, e o exemplo ao lado mostra o que aparece e o que some.
 
